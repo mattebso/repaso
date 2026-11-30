@@ -7,7 +7,7 @@ body{margin:0;font:18px/1.45 -apple-system,system-ui,sans-serif;background:#1014
 .btns{display:flex;gap:10px;margin-top:16px}button{flex:1;padding:15px;border:0;border-radius:12px;font-size:16px;font-weight:600;color:#fff;cursor:pointer}
 .show{background:#3a6ea5}.again{background:#a5433a}.hard{background:#a58a3a}.good{background:#3a8a5a}.done{text-align:center;font-size:20px;padding:40px 0}
 </style></head><body><div class="w"><h1><span>Repaso diario</span><span id="cnt"></span></h1><div id="app"></div></div><script>
-const S=JSON.parse(localStorage.repaso||"{}"),DAY=864e5,today=Math.floor(Date.now()/DAY),NEW_PER_DAY=10;
+const S=JSON.parse(localStorage.repaso||"{}"),DAY=864e5,today=Math.floor(Date.now()/DAY),NEW_PER_DAY=20;
 let queue=[],cur;const save=()=>localStorage.repaso=JSON.stringify(S);
 fetch("cards.json?"+Date.now()).then(r=>r.json()).then(cards=>{
  let due=cards.filter(c=>S[c.id]&&S[c.id].due<=today),fresh=cards.filter(c=>!S[c.id]).reverse().slice(0,NEW_PER_DAY);

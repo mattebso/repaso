@@ -1,334 +1,5 @@
 [
  {
-  "id": "092f8a97b6",
-  "es": "el cansancio",
-  "en": "tiredness",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "9d13002bd6",
-  "es": "muerto",
-  "en": "dead (tired)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "bca997b9fe",
-  "es": "agotado",
-  "en": "exhausted",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "4bac760c18",
-  "es": "molido",
-  "en": "worn out",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "186fd39818",
-  "es": "reventado",
-  "en": "exhausted (esp. after physical effort)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "ba83b892bb",
-  "es": "el billete",
-  "en": "banknote",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "84b439b6a9",
-  "es": "el duro",
-  "en": "old 5-peseta coin",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "e9f937d481",
-  "es": "el metálico",
-  "en": "cash",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "53f8c2f5ee",
-  "es": "la chatarra",
-  "en": "small change (colloquial); scrap metal",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "e50df8adae",
-  "es": "la pena",
-  "en": "pity; something bad",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "2a29e302f9",
-  "es": "el churro",
-  "en": "botch, bad job (colloquial)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "6c3257f39e",
-  "es": "el zulo",
-  "en": "tiny cramped hole of a flat; hideout",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "be3dffe0f6",
-  "es": "las palomitas",
-  "en": "popcorn",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "d045ff5a60",
-  "es": "las rosetas",
-  "en": "popcorn (Andalusian)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "f7d80b6abf",
-  "es": "atemporal",
-  "en": "timeless",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "f0b2084b26",
-  "es": "el atasco",
-  "en": "blockage, clog; traffic jam",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "095612e1b2",
-  "es": "la fuga",
-  "en": "leak; escape",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "bda09404ae",
-  "es": "la fuga de la cárcel",
-  "en": "prison break",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "f433dbdf45",
-  "es": "la persiana",
-  "en": "window blind",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "575a9bdc71",
-  "es": "el grifo",
-  "en": "tap, faucet",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "94d1ab36f2",
-  "es": "la avería",
-  "en": "breakdown, fault",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "968ae40a14",
-  "es": "gotear",
-  "en": "to drip, leak",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "8368bdafe8",
-  "es": "fundirse",
-  "en": "to blow (bulb/fuse); to melt",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "e280a93dbf",
-  "es": "la humedad",
-  "en": "humidity; damp",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "6e5a9bc8f8",
-  "es": "la mampara",
-  "en": "shower screen",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "1c4e737e9c",
-  "es": "el toldo",
-  "en": "awning",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "582097303f",
-  "es": "derretirse",
-  "en": "to melt (like ice)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "ab455017ef",
-  "es": "molesto",
-  "en": "annoyed",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "bb16102f19",
-  "es": "enfadado",
-  "en": "angry",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "bad4c45cb6",
-  "es": "cabreado",
-  "en": "furious, pissed off (colloquial)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "390a6289ba",
-  "es": "quillo",
-  "en": "mate, dude (Andalusian, from chiquillo)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "4b0dd7dcb6",
-  "es": "el nano",
-  "en": "mate, kid (Valencian colloquial)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "aeccea0cc5",
-  "es": "la madrugada",
-  "en": "the early hours (after midnight, before dawn)",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "02dcadc0f4",
-  "es": "trasnochar",
-  "en": "to stay up late / pull an all-nighter",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "701b8f5adf",
-  "es": "el refrán",
-  "en": "saying, proverb",
-  "src": "Vocab",
-  "date": ""
- },
- {
-  "id": "44ab43169c",
-  "es": "Escala de enfado (de menos a más)",
-  "en": "molesto → enfadado → cabreado",
-  "src": "Grammar",
-  "date": ""
- },
- {
-  "id": "bd6248c84f",
-  "es": "estar hecho polvo",
-  "en": "to be exhausted, wiped out",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "4e5026a54a",
-  "es": "estar para el arrastre",
-  "en": "to be worn out, almost dead",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "99c796982e",
-  "es": "ser una pasada",
-  "en": "to be amazing / too much (very expensive)",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "ff70cb0261",
-  "es": "no tener ni un duro",
-  "en": "to be flat broke",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "9aab5ba7ad",
-  "es": "pagar en metálico",
-  "en": "to pay in cash",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "d22a0871cc",
-  "es": "saltar los plomos",
-  "en": "the fuses to blow / power trips out",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "c4a1dceaa4",
-  "es": "echar una mano",
-  "en": "to give/lend a hand",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "2bea894022",
-  "es": "llevarse bien con alguien",
-  "en": "to get along well with someone",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "56a13f9503",
-  "es": "me llevo bien con...",
-  "en": "I get along well with...",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "687b9bc719",
-  "es": "hacer la vista gorda",
-  "en": "to turn a blind eye",
-  "src": "Expressions",
-  "date": ""
- },
- {
-  "id": "104879b563",
-  "es": "anticipar",
-  "en": "to anticipate (anticipaba = I was anticipating)",
-  "src": "Vocab",
-  "date": "2026-06-16"
- },
- {
   "id": "07c130ddc3",
   "es": "la anticipación",
   "en": "anticipation",
@@ -336,17 +7,10 @@
   "date": "2026-06-16"
  },
  {
-  "id": "20d111f5fe",
-  "es": "¿Imperfecto o indefinido para describir la escena de fondo?",
-  "en": "imperfecto (era, estaba, esperaba)",
-  "src": "Grammar",
-  "date": "2026-06-16"
- },
- {
-  "id": "b03bcc90ae",
-  "es": "¿Imperfecto o indefinido para la acción que interrumpe?",
-  "en": "indefinido (de repente fue mi turno)",
-  "src": "Grammar",
+  "id": "104879b563",
+  "es": "anticipar",
+  "en": "to anticipate (anticipaba = I was anticipating)",
+  "src": "Vocab",
   "date": "2026-06-16"
  },
  {
@@ -367,6 +31,20 @@
   "id": "787c37ba18",
   "es": "Imperfecto + indefinido in a story?",
   "en": "Imperfect sets the scene, indefinido interrupts it: 'Estaba de pie, esperando..., y de repente fue mi turno.'",
+  "src": "Grammar",
+  "date": "2026-06-16"
+ },
+ {
+  "id": "20d111f5fe",
+  "es": "¿Imperfecto o indefinido para describir la escena de fondo?",
+  "en": "imperfecto (era, estaba, esperaba)",
+  "src": "Grammar",
+  "date": "2026-06-16"
+ },
+ {
+  "id": "b03bcc90ae",
+  "es": "¿Imperfecto o indefinido para la acción que interrumpe?",
+  "en": "indefinido (de repente fue mi turno)",
   "src": "Grammar",
   "date": "2026-06-16"
  },
@@ -401,14 +79,14 @@
  {
   "id": "cc39095f83",
   "es": "la disyuntiva",
-  "en": "a dilemma, a choice between two options (¿cuál elección tomar?)",
+  "en": "dilemma; choice between two options",
   "src": "Vocab",
   "date": "2026-06-19"
  },
  {
   "id": "b0c32af297",
   "es": "el martirio",
-  "en": "torment, suffering, a burden (sufrimiento, una carga)",
+  "en": "martyrdom; ordeal, torment (suffering, a burden)",
   "src": "Vocab",
   "date": "2026-06-19"
  },
@@ -422,21 +100,7 @@
  {
   "id": "33e150925a",
   "es": "el/la pasante",
-  "en": "intern (also: practicante)",
-  "src": "Vocab",
-  "date": "2026-06-19"
- },
- {
-  "id": "b9086ff4be",
-  "es": "la beca",
-  "en": "scholarship",
-  "src": "Vocab",
-  "date": "2026-06-19"
- },
- {
-  "id": "8401d5d54a",
-  "es": "despedir",
-  "en": "to say goodbye to; to fire someone (despedirse = to say goodbye)",
+  "en": "intern, trainee",
   "src": "Vocab",
   "date": "2026-06-19"
  },
@@ -448,37 +112,58 @@
   "date": "2026-06-19"
  },
  {
+  "id": "b9086ff4be",
+  "es": "la beca",
+  "en": "scholarship, grant",
+  "src": "Vocab",
+  "date": "2026-06-19"
+ },
+ {
+  "id": "8401d5d54a",
+  "es": "despedir",
+  "en": "to say goodbye to; to fire someone (despedirse = to say goodbye)",
+  "src": "Vocab",
+  "date": "2026-06-19"
+ },
+ {
   "id": "bc782995b5",
   "es": "inusual",
-  "en": "unusual (no es usual)",
+  "en": "unusual",
+  "src": "Vocab",
+  "date": "2026-07-10"
+ },
+ {
+  "id": "e4a224d621",
+  "es": "Irlanda",
+  "en": "Ireland (not 'Irlandia')",
   "src": "Vocab",
   "date": "2026-07-10"
  },
  {
   "id": "c3cdbbf417",
   "es": "ligado",
-  "en": "linked, tied to",
+  "en": "linked, tied",
   "src": "Vocab",
   "date": "2026-07-10"
  },
  {
   "id": "c3e0330a0a",
   "es": "el choque",
-  "en": "shock, clash (choque cultural = culture shock)",
-  "src": "Vocab",
-  "date": "2026-07-10"
- },
- {
-  "id": "42269eaed9",
-  "es": "las costumbres",
-  "en": "customs, norms",
+  "en": "clash, shock, crash",
   "src": "Vocab",
   "date": "2026-07-10"
  },
  {
   "id": "5aa0bd06a8",
   "es": "la fila",
-  "en": "line, queue (also cola in Spain)",
+  "en": "line, row, queue",
+  "src": "Vocab",
+  "date": "2026-07-10"
+ },
+ {
+  "id": "42269eaed9",
+  "es": "las costumbres",
+  "en": "customs, habits, norms",
   "src": "Vocab",
   "date": "2026-07-10"
  },
@@ -487,6 +172,20 @@
   "es": "¿Cómo se llama Ireland en español?",
   "en": "Irlanda (no Irlandia)",
   "src": "Grammar",
+  "date": "2026-07-10"
+ },
+ {
+  "id": "bb4933ab0c",
+  "es": "el choque cultural",
+  "en": "culture shock",
+  "src": "Expressions",
+  "date": "2026-07-10"
+ },
+ {
+  "id": "0f816c62f1",
+  "es": "la música de despecho",
+  "en": "heartbreak / spite music (songs about being dumped)",
+  "src": "Expressions",
   "date": "2026-07-10"
  },
  {
@@ -499,7 +198,7 @@
  {
   "id": "3be6073a84",
   "es": "la insolación",
-  "en": "heatstroke",
+  "en": "heatstroke, sunstroke",
   "src": "Vocab",
   "date": "2026-07-14"
  },
@@ -513,7 +212,7 @@
  {
   "id": "7dbef588a6",
   "es": "bronceado",
-  "en": "tanned; a tan",
+  "en": "tanned; (el bronceado) tan",
   "src": "Vocab",
   "date": "2026-07-14"
  },
@@ -532,30 +231,44 @@
   "date": "2026-07-14"
  },
  {
+  "id": "e92392bf2d",
+  "es": "la piedra",
+  "en": "stone, small rock",
+  "src": "Vocab",
+  "date": "2026-07-14"
+ },
+ {
   "id": "6f3a25d890",
   "es": "la sombrilla",
-  "en": "beach umbrella",
+  "en": "beach umbrella, parasol",
   "src": "Vocab",
   "date": "2026-07-14"
  },
  {
   "id": "958b7faa23",
   "es": "la sombra",
-  "en": "shade",
+  "en": "shade, shadow",
+  "src": "Vocab",
+  "date": "2026-07-14"
+ },
+ {
+  "id": "c724191395",
+  "es": "fresco",
+  "en": "cool, fresh",
   "src": "Vocab",
   "date": "2026-07-14"
  },
  {
   "id": "94f7f8f9c9",
   "es": "templado",
-  "en": "mild, temperate",
+  "en": "mild, lukewarm (temperature)",
   "src": "Vocab",
   "date": "2026-07-14"
  },
  {
   "id": "6177798251",
   "es": "el significado",
-  "en": "a meaning",
+  "en": "meaning",
   "src": "Vocab",
   "date": "2026-07-14"
  },
@@ -569,63 +282,7 @@
  {
   "id": "a7087f669b",
   "es": "el chiringuito",
-  "en": "beach bar / kiosk",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "72b25ae378",
-  "es": "la horchata de chufa",
-  "en": "tiger-nut drink (Valencia)",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "5c2ec9de1d",
-  "es": "el senderismo",
-  "en": "hiking",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "aa961094c3",
-  "es": "la hoguera / la fogata",
-  "en": "bonfire / campfire",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "ef3a3b26da",
-  "es": "significativamente",
-  "en": "significantly",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "e72c431af5",
-  "es": "inclemente",
-  "en": "harsh, severe (weather)",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "2d65c437be",
-  "es": "la clemencia",
-  "en": "mercy (tener piedad)",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "e92392bf2d",
-  "es": "la piedra",
-  "en": "stone, small rock",
-  "src": "Vocab",
-  "date": "2026-07-14"
- },
- {
-  "id": "c724191395",
-  "es": "fresco",
-  "en": "cool, fresh",
+  "en": "beach bar / snack stall",
   "src": "Vocab",
   "date": "2026-07-14"
  },
@@ -633,6 +290,13 @@
   "id": "3b1e7f3aa5",
   "es": "la chufa",
   "en": "tiger nut (used for horchata)",
+  "src": "Vocab",
+  "date": "2026-07-14"
+ },
+ {
+  "id": "5c2ec9de1d",
+  "es": "el senderismo",
+  "en": "hiking",
   "src": "Vocab",
   "date": "2026-07-14"
  },
@@ -651,6 +315,27 @@
   "date": "2026-07-14"
  },
  {
+  "id": "ef3a3b26da",
+  "es": "significativamente",
+  "en": "significantly",
+  "src": "Vocab",
+  "date": "2026-07-14"
+ },
+ {
+  "id": "e72c431af5",
+  "es": "inclemente",
+  "en": "harsh, severe (e.g. weather)",
+  "src": "Vocab",
+  "date": "2026-07-14"
+ },
+ {
+  "id": "2d65c437be",
+  "es": "la clemencia",
+  "en": "mercy, clemency",
+  "src": "Vocab",
+  "date": "2026-07-14"
+ },
+ {
   "id": "ba6db71e53",
   "es": "clemente",
   "en": "merciful",
@@ -658,17 +343,17 @@
   "date": "2026-07-14"
  },
  {
-  "id": "82c3de8cfa",
-  "es": "se le fueron las luces",
-  "en": "he/she passed out (lit. the lights went out)",
-  "src": "Expressions",
+  "id": "72b25ae378",
+  "es": "la horchata de chufa",
+  "en": "tiger-nut drink (Valencia)",
+  "src": "Vocab",
   "date": "2026-07-14"
  },
  {
-  "id": "6fa2459a02",
-  "es": "dale caña",
-  "en": "go for it, hurry, give it some welly (ir rápidamente)",
-  "src": "Expressions",
+  "id": "aa961094c3",
+  "es": "la hoguera / la fogata",
+  "en": "bonfire / campfire",
+  "src": "Vocab",
   "date": "2026-07-14"
  },
  {
@@ -700,30 +385,37 @@
   "date": "2026-07-14"
  },
  {
-  "id": "ad16531bdc",
-  "es": "ida y vuelta",
-  "en": "round trip / there and back",
+  "id": "82c3de8cfa",
+  "es": "se le fueron las luces",
+  "en": "he/she passed out (lit. the lights went out)",
   "src": "Expressions",
-  "date": "2026-07-16"
+  "date": "2026-07-14"
+ },
+ {
+  "id": "6fa2459a02",
+  "es": "dale caña",
+  "en": "go for it, hurry, give it some welly (ir rápidamente)",
+  "src": "Expressions",
+  "date": "2026-07-14"
  },
  {
   "id": "d820f33776",
   "es": "el agobio",
-  "en": "overwhelm, stress",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "15abdbf968",
-  "es": "veíamos",
-  "en": "we used to watch (imperfecto de ver)",
+  "en": "overwhelm, stress, feeling swamped",
   "src": "Vocab",
   "date": "2026-07-16"
  },
  {
   "id": "d136f3dff3",
   "es": "decembrino",
-  "en": "related to December (las fiestas decembrinas)",
+  "en": "December (adj.), e.g. las fiestas decembrinas",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "61eff44f00",
+  "es": "la nostalgia",
+  "en": "nostalgia",
   "src": "Vocab",
   "date": "2026-07-16"
  },
@@ -751,7 +443,7 @@
  {
   "id": "ba7658756b",
   "es": "perturbar",
-  "en": "to disturb",
+  "en": "to disturb, to unsettle",
   "src": "Vocab",
   "date": "2026-07-16"
  },
@@ -759,48 +451,6 @@
   "id": "c34c690414",
   "es": "tajantemente",
   "en": "bluntly, categorically",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "fb79fde656",
-  "es": "decepcionar(se)",
-  "en": "to disappoint (to be disappointed)",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "e7c511230e",
-  "es": "la falacia",
-  "en": "fallacy, a false belief",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "20a0cc6033",
-  "es": "arraigado",
-  "en": "deep-rooted, ingrained (creencia arraigada)",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "47b0328e45",
-  "es": "lícito",
-  "en": "legal, permitted",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "47ef089ce4",
-  "es": "evitar",
-  "en": "to avoid",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
-  "id": "61eff44f00",
-  "es": "la nostalgia",
-  "en": "nostalgia",
   "src": "Vocab",
   "date": "2026-07-16"
  },
@@ -819,17 +469,59 @@
   "date": "2026-07-16"
  },
  {
+  "id": "e7c511230e",
+  "es": "la falacia",
+  "en": "fallacy, falsehood",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "20a0cc6033",
+  "es": "arraigado",
+  "en": "deep-rooted, ingrained",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "47b0328e45",
+  "es": "lícito",
+  "en": "lawful, legitimate",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "47ef089ce4",
+  "es": "evitar",
+  "en": "to avoid",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "ad16531bdc",
+  "es": "ida y vuelta",
+  "en": "round trip / there and back",
+  "src": "Expressions",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "15abdbf968",
+  "es": "veíamos",
+  "en": "we used to watch (imperfecto de ver)",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
+  "id": "fb79fde656",
+  "es": "decepcionar(se)",
+  "en": "to disappoint (to be disappointed)",
+  "src": "Vocab",
+  "date": "2026-07-16"
+ },
+ {
   "id": "368049e142",
   "es": "'we used to watch' in Spanish?",
   "en": "veíamos (imperfecto of ver)",
   "src": "Grammar",
-  "date": "2026-07-16"
- },
- {
-  "id": "e4a5d4d0c4",
-  "es": "en pos de",
-  "en": "in pursuit of, in favour of",
-  "src": "Expressions",
   "date": "2026-07-16"
  },
  {
@@ -847,25 +539,11 @@
   "date": "2026-07-16"
  },
  {
-  "id": "a4743028ec",
-  "es": "la ventaja / la desventaja",
-  "en": "advantage / disadvantage (pros and cons)",
-  "src": "Vocab",
-  "date": "2026-07-20"
- },
- {
-  "id": "5a043865b3",
-  "es": "el enfoque",
-  "en": "focus, approach",
-  "src": "Vocab",
-  "date": "2026-07-20"
- },
- {
-  "id": "d9bc4e907e",
-  "es": "el barril",
-  "en": "barrel (barbacoa de barril = barrel BBQ)",
-  "src": "Vocab",
-  "date": "2026-07-20"
+  "id": "e4a5d4d0c4",
+  "es": "en pos de",
+  "en": "in pursuit of, in favour of",
+  "src": "Expressions",
+  "date": "2026-07-16"
  },
  {
   "id": "6e39753982",
@@ -882,9 +560,30 @@
   "date": "2026-07-20"
  },
  {
+  "id": "5a043865b3",
+  "es": "el enfoque",
+  "en": "focus, approach",
+  "src": "Vocab",
+  "date": "2026-07-20"
+ },
+ {
+  "id": "a4743028ec",
+  "es": "la ventaja / la desventaja",
+  "en": "advantage / disadvantage (pros and cons)",
+  "src": "Vocab",
+  "date": "2026-07-20"
+ },
+ {
+  "id": "d9bc4e907e",
+  "es": "el barril",
+  "en": "barrel (barbacoa de barril = barrel BBQ)",
+  "src": "Vocab",
+  "date": "2026-07-20"
+ },
+ {
   "id": "704e2b161f",
   "es": "caer en la cuenta",
-  "en": "to realize, for it to dawn on you (he caído en la cuenta)",
+  "en": "to realise, to suddenly understand",
   "src": "Expressions",
   "date": "2026-07-20"
  },
@@ -894,6 +593,13 @@
   "en": "it's just dawned on me / I've realised",
   "src": "Expressions",
   "date": "2026-07-20"
+ },
+ {
+  "id": "cbba381711",
+  "es": "el dilema",
+  "en": "dilemma",
+  "src": "Vocab",
+  "date": "2026-07-24"
  },
  {
   "id": "5771cda811",
@@ -926,21 +632,21 @@
  {
   "id": "48c4be9a55",
   "es": "delatar",
-  "en": "to inform on, turn someone in",
+  "en": "to inform on, to turn in",
   "src": "Vocab",
   "date": "2026-07-24"
  },
  {
   "id": "9fcc81931d",
   "es": "el arrepentimiento",
-  "en": "regret",
+  "en": "regret, repentance",
   "src": "Vocab",
   "date": "2026-07-24"
  },
  {
-  "id": "5647e09804",
-  "es": "arrepentirse",
-  "en": "to regret (shorter-term than remordimiento)",
+  "id": "2f647bc241",
+  "es": "arrepentirse (de)",
+  "en": "to regret, to repent",
   "src": "Vocab",
   "date": "2026-07-24"
  },
@@ -959,16 +665,9 @@
   "date": "2026-07-24"
  },
  {
-  "id": "cbba381711",
-  "es": "el dilema",
-  "en": "dilemma",
-  "src": "Vocab",
-  "date": "2026-07-24"
- },
- {
-  "id": "2f647bc241",
-  "es": "arrepentirse (de)",
-  "en": "to regret, to repent",
+  "id": "5647e09804",
+  "es": "arrepentirse",
+  "en": "to regret (shorter-term than remordimiento)",
   "src": "Vocab",
   "date": "2026-07-24"
  },
@@ -989,7 +688,7 @@
  {
   "id": "40a15edd9a",
   "es": "disminuir",
-  "en": "to decrease, diminish (disminuyen)",
+  "en": "to decrease, to diminish",
   "src": "Vocab",
   "date": "2026-08-04"
  },
@@ -999,76 +698,6 @@
   "en": "in favour (of); pro",
   "src": "Expressions",
   "date": "2026-08-04"
- },
- {
-  "id": "11beb8ad33",
-  "es": "la esclavitud",
-  "en": "slavery",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "47ffb8ed2c",
-  "es": "el súbdito",
-  "en": "subject (of a king)",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "fb73d6bf24",
-  "es": "inalcanzable",
-  "en": "unattainable",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "6fc45319d7",
-  "es": "conseguir",
-  "en": "to get, achieve",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "4ab0d4104d",
-  "es": "la discordia",
-  "en": "discord, conflict",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "3a9118cd31",
-  "es": "la abeja",
-  "en": "bee",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "92098fb993",
-  "es": "perjudicar",
-  "en": "to harm",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "84863f4baf",
-  "es": "el daño",
-  "en": "damage, harm",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "10a906fe81",
-  "es": "otorgar",
-  "en": "to grant, award",
-  "src": "Vocab",
-  "date": "2026-08-07"
- },
- {
-  "id": "4ef80db083",
-  "es": "malcriar",
-  "en": "to spoil (a child)",
-  "src": "Vocab",
-  "date": "2026-08-07"
  },
  {
   "id": "1a5678fb7a",
@@ -1085,31 +714,73 @@
   "date": "2026-08-07"
  },
  {
-  "id": "0f4f99d37c",
-  "es": "haría",
-  "en": "condicional de hacer",
-  "src": "Grammar",
+  "id": "11beb8ad33",
+  "es": "la esclavitud",
+  "en": "slavery",
+  "src": "Vocab",
   "date": "2026-08-07"
  },
  {
-  "id": "9ba4e46e15",
-  "es": "haga",
-  "en": "subjuntivo de hacer",
-  "src": "Grammar",
+  "id": "47ffb8ed2c",
+  "es": "el súbdito",
+  "en": "subject (of a monarch)",
+  "src": "Vocab",
   "date": "2026-08-07"
  },
  {
-  "id": "72eb415189",
-  "es": "ha vuelto",
-  "en": "pretérito perfecto de volver",
-  "src": "Grammar",
+  "id": "fb73d6bf24",
+  "es": "inalcanzable",
+  "en": "unattainable, unreachable",
+  "src": "Vocab",
   "date": "2026-08-07"
  },
  {
-  "id": "cec571f462",
-  "es": "lo mismo vs el mismo",
-  "en": "lo mismo = the same thing (general); el mismo = the same one (specific)",
-  "src": "Grammar",
+  "id": "6fc45319d7",
+  "es": "conseguir",
+  "en": "to get, to achieve",
+  "src": "Vocab",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "3a9118cd31",
+  "es": "la abeja",
+  "en": "bee",
+  "src": "Vocab",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "92098fb993",
+  "es": "perjudicar",
+  "en": "to harm, to damage",
+  "src": "Vocab",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "84863f4baf",
+  "es": "el daño",
+  "en": "damage, harm",
+  "src": "Vocab",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "10a906fe81",
+  "es": "otorgar",
+  "en": "to grant, to award",
+  "src": "Vocab",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "4ef80db083",
+  "es": "malcriar",
+  "en": "to spoil (a child)",
+  "src": "Vocab",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "4ab0d4104d",
+  "es": "la discordia",
+  "en": "discord, conflict",
+  "src": "Vocab",
   "date": "2026-08-07"
  },
  {
@@ -1141,10 +812,31 @@
   "date": "2026-08-07"
  },
  {
-  "id": "9b90ac11cd",
-  "es": "a grosso modo",
-  "en": "roughly, in broad strokes",
-  "src": "Expressions",
+  "id": "0f4f99d37c",
+  "es": "haría",
+  "en": "condicional de hacer",
+  "src": "Grammar",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "9ba4e46e15",
+  "es": "haga",
+  "en": "subjuntivo de hacer",
+  "src": "Grammar",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "72eb415189",
+  "es": "ha vuelto",
+  "en": "pretérito perfecto de volver",
+  "src": "Grammar",
+  "date": "2026-08-07"
+ },
+ {
+  "id": "cec571f462",
+  "es": "lo mismo vs el mismo",
+  "en": "lo mismo = the same thing (general); el mismo = the same one (specific)",
+  "src": "Grammar",
   "date": "2026-08-07"
  },
  {
@@ -1155,51 +847,16 @@
   "date": "2026-08-07"
  },
  {
-  "id": "f5b4e3b16b",
-  "es": "mis compatriotas",
-  "en": "my fellow countrymen",
-  "src": "Vocab",
-  "date": "2026-08-11"
- },
- {
-  "id": "f824370177",
-  "es": "la jornada laboral",
-  "en": "working day / hours (part-time vs full-time)",
-  "src": "Vocab",
-  "date": "2026-08-11"
- },
- {
-  "id": "da06cd24ae",
-  "es": "la renta",
-  "en": "income (ingresos)",
-  "src": "Vocab",
-  "date": "2026-08-11"
- },
- {
-  "id": "397ddef04e",
-  "es": "implantar",
-  "en": "to implement, put in place",
-  "src": "Vocab",
-  "date": "2026-08-11"
- },
- {
-  "id": "af25778c8f",
-  "es": "la consumición",
-  "en": "a drink/item ordered (in a bar); consumption",
-  "src": "Vocab",
-  "date": "2026-08-11"
- },
- {
-  "id": "587348fcf1",
-  "es": "los recursos",
-  "en": "resources (the basics: food, water)",
-  "src": "Vocab",
-  "date": "2026-08-11"
+  "id": "9b90ac11cd",
+  "es": "a grosso modo",
+  "en": "roughly, in broad strokes",
+  "src": "Expressions",
+  "date": "2026-08-07"
  },
  {
   "id": "6db30024cc",
   "es": "alegrar",
-  "en": "to make happy, gladden",
+  "en": "to make happy, to gladden",
   "src": "Vocab",
   "date": "2026-08-11"
  },
@@ -1207,6 +864,20 @@
   "id": "38e9aac460",
   "es": "el/la compatriota",
   "en": "compatriot, fellow countryman",
+  "src": "Vocab",
+  "date": "2026-08-11"
+ },
+ {
+  "id": "f824370177",
+  "es": "la jornada laboral",
+  "en": "working day / working hours (e.g. part-time vs full-time)",
+  "src": "Vocab",
+  "date": "2026-08-11"
+ },
+ {
+  "id": "da06cd24ae",
+  "es": "la renta",
+  "en": "income",
   "src": "Vocab",
   "date": "2026-08-11"
  },
@@ -1225,6 +896,13 @@
   "date": "2026-08-11"
  },
  {
+  "id": "397ddef04e",
+  "es": "implantar",
+  "en": "to introduce, to put in place, to implement",
+  "src": "Vocab",
+  "date": "2026-08-11"
+ },
+ {
   "id": "0d3be291dd",
   "es": "el consumo",
   "en": "consumption",
@@ -1232,10 +910,24 @@
   "date": "2026-08-11"
  },
  {
-  "id": "3bf39219e9",
-  "es": "requiere que + ?",
-  "en": "subjuntivo: it doesn't describe a real condition",
-  "src": "Grammar",
+  "id": "587348fcf1",
+  "es": "los recursos",
+  "en": "resources (basics: food, water)",
+  "src": "Vocab",
+  "date": "2026-08-11"
+ },
+ {
+  "id": "f5b4e3b16b",
+  "es": "mis compatriotas",
+  "en": "my fellow countrymen",
+  "src": "Vocab",
+  "date": "2026-08-11"
+ },
+ {
+  "id": "af25778c8f",
+  "es": "la consumición",
+  "en": "a drink/item ordered (in a bar); consumption",
+  "src": "Vocab",
   "date": "2026-08-11"
  },
  {
@@ -1253,9 +945,16 @@
   "date": "2026-08-11"
  },
  {
-  "id": "8bd14f7a73",
-  "es": "me alegra que...",
-  "en": "I'm glad that... (+ subjuntivo)",
+  "id": "3bf39219e9",
+  "es": "requiere que + ?",
+  "en": "subjuntivo: it doesn't describe a real condition",
+  "src": "Grammar",
+  "date": "2026-08-11"
+ },
+ {
+  "id": "014948a318",
+  "es": "me alegra (que + subj.)",
+  "en": "it makes me happy (that)",
   "src": "Expressions",
   "date": "2026-08-11"
  },
@@ -1267,9 +966,9 @@
   "date": "2026-08-11"
  },
  {
-  "id": "014948a318",
-  "es": "me alegra (que + subj.)",
-  "en": "it makes me happy (that)",
+  "id": "8bd14f7a73",
+  "es": "me alegra que...",
+  "en": "I'm glad that... (+ subjuntivo)",
   "src": "Expressions",
   "date": "2026-08-11"
  },
@@ -1337,6 +1036,27 @@
   "date": "2026-08-18"
  },
  {
+  "id": "aeccea0cc5",
+  "es": "la madrugada",
+  "en": "the early hours (after midnight, before dawn)",
+  "src": "Vocab",
+  "date": "2026-08-18"
+ },
+ {
+  "id": "02dcadc0f4",
+  "es": "trasnochar",
+  "en": "to stay up late / pull an all-nighter",
+  "src": "Vocab",
+  "date": "2026-08-18"
+ },
+ {
+  "id": "701b8f5adf",
+  "es": "el refrán",
+  "en": "saying, proverb",
+  "src": "Vocab",
+  "date": "2026-08-18"
+ },
+ {
   "id": "b26f633aeb",
   "es": "no tener pelos en la lengua",
   "en": "to speak one's mind, not mince words",
@@ -1354,6 +1074,27 @@
   "id": "775848cc2e",
   "es": "no le busques tres pies al gato",
   "en": "don't look for problems that don't exist; don't overcomplicate things",
+  "src": "Expressions",
+  "date": "2026-08-18"
+ },
+ {
+  "id": "2bea894022",
+  "es": "llevarse bien con alguien",
+  "en": "to get along well with someone",
+  "src": "Expressions",
+  "date": "2026-08-18"
+ },
+ {
+  "id": "56a13f9503",
+  "es": "me llevo bien con...",
+  "en": "I get along well with...",
+  "src": "Expressions",
+  "date": "2026-08-18"
+ },
+ {
+  "id": "687b9bc719",
+  "es": "hacer la vista gorda",
+  "en": "to turn a blind eye",
   "src": "Expressions",
   "date": "2026-08-18"
  },
@@ -1736,6 +1477,160 @@
   "date": "2026-08-28"
  },
  {
+  "id": "092f8a97b6",
+  "es": "el cansancio",
+  "en": "tiredness",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "9d13002bd6",
+  "es": "muerto",
+  "en": "dead (tired)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "bca997b9fe",
+  "es": "agotado",
+  "en": "exhausted",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "4bac760c18",
+  "es": "molido",
+  "en": "worn out",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "186fd39818",
+  "es": "reventado",
+  "en": "exhausted (esp. after physical effort)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "edfeafb056",
+  "es": "la pasta",
+  "en": "money (colloquial: dough)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "ba83b892bb",
+  "es": "el billete",
+  "en": "banknote",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "84b439b6a9",
+  "es": "el duro",
+  "en": "old 5-peseta coin",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "e9f937d481",
+  "es": "el metálico",
+  "en": "cash",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "53f8c2f5ee",
+  "es": "la chatarra",
+  "en": "small change (colloquial); scrap metal",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "e50df8adae",
+  "es": "la pena",
+  "en": "pity; something bad",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "2a29e302f9",
+  "es": "el churro",
+  "en": "botch, bad job (colloquial)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "6c3257f39e",
+  "es": "el zulo",
+  "en": "tiny cramped hole of a flat; hideout",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "be3dffe0f6",
+  "es": "las palomitas",
+  "en": "popcorn",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "d045ff5a60",
+  "es": "las rosetas",
+  "en": "popcorn (Andalusian)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "f7d80b6abf",
+  "es": "atemporal",
+  "en": "timeless",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "ab455017ef",
+  "es": "molesto",
+  "en": "annoyed",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "bb16102f19",
+  "es": "enfadado",
+  "en": "angry",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "bad4c45cb6",
+  "es": "cabreado",
+  "en": "furious, pissed off (colloquial)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "390a6289ba",
+  "es": "quillo",
+  "en": "mate, dude (Andalusian, from chiquillo)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "4b0dd7dcb6",
+  "es": "el nano",
+  "en": "mate, kid (Valencian colloquial)",
+  "src": "Vocab",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "44ab43169c",
+  "es": "Escala de enfado (de menos a más)",
+  "en": "molesto → enfadado → cabreado",
+  "src": "Grammar",
+  "date": "2026-08-28"
+ },
+ {
   "id": "d1fd8b467f",
   "es": "caer gotas",
   "en": "to be spitting / a few drops falling",
@@ -1746,6 +1641,48 @@
   "id": "162b3a4aeb",
   "es": "llover a cántaros",
   "en": "to pour, rain cats and dogs",
+  "src": "Expressions",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "bd6248c84f",
+  "es": "estar hecho polvo",
+  "en": "to be exhausted, wiped out",
+  "src": "Expressions",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "4e5026a54a",
+  "es": "estar para el arrastre",
+  "en": "to be worn out, almost dead",
+  "src": "Expressions",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "99c796982e",
+  "es": "ser una pasada",
+  "en": "to be amazing / too much (very expensive)",
+  "src": "Expressions",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "ff70cb0261",
+  "es": "no tener ni un duro",
+  "en": "to be flat broke",
+  "src": "Expressions",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "9aab5ba7ad",
+  "es": "pagar en metálico",
+  "en": "to pay in cash",
+  "src": "Expressions",
+  "date": "2026-08-28"
+ },
+ {
+  "id": "c4a1dceaa4",
+  "es": "echar una mano",
+  "en": "to give/lend a hand",
   "src": "Expressions",
   "date": "2026-08-28"
  },
@@ -1932,6 +1869,167 @@
   "date": "2026-09-08"
  },
  {
+  "id": "f0b2084b26",
+  "es": "el atasco",
+  "en": "blockage, clog; traffic jam",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "095612e1b2",
+  "es": "la fuga",
+  "en": "leak; escape",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "bda09404ae",
+  "es": "la fuga de la cárcel",
+  "en": "prison break",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "f433dbdf45",
+  "es": "la persiana",
+  "en": "window blind",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "575a9bdc71",
+  "es": "el grifo",
+  "en": "tap, faucet",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "94d1ab36f2",
+  "es": "la avería",
+  "en": "breakdown, fault",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "968ae40a14",
+  "es": "gotear",
+  "en": "to drip, leak",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "8368bdafe8",
+  "es": "fundirse",
+  "en": "to blow (bulb/fuse); to melt",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "e280a93dbf",
+  "es": "la humedad",
+  "en": "humidity; damp",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "6e5a9bc8f8",
+  "es": "la mampara",
+  "en": "shower screen",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "1c4e737e9c",
+  "es": "el toldo",
+  "en": "awning",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "582097303f",
+  "es": "derretirse",
+  "en": "to melt (like ice)",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "3772957d0f",
+  "es": "saltar",
+  "en": "to jump",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "d1760e5095",
+  "es": "la limpieza",
+  "en": "cleaning, cleanliness",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "2699e87f3c",
+  "es": "ordenado",
+  "en": "tidy, organized",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "59e818a8b5",
+  "es": "mugriento",
+  "en": "filthy, grimy",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "1fbaabe7b4",
+  "es": "abarrotado",
+  "en": "packed, crammed",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "feddf7d7bf",
+  "es": "fregar",
+  "en": "to mop; to wash (dishes)",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "db6553d3f6",
+  "es": "regar",
+  "en": "to water (plants)",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "5e0fbef9dd",
+  "es": "petado",
+  "en": "packed, completely full (colloquial)",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "4aa025f539",
+  "es": "andar",
+  "en": "to walk",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "7410a6e1a5",
+  "es": "cojear",
+  "en": "to limp",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "33bf656800",
+  "es": "tropezar con",
+  "en": "to trip over / stumble on",
+  "src": "Vocab",
+  "date": "2026-09-08"
+ },
+ {
   "id": "3e359a78b8",
   "es": "estar sin blanca",
   "en": "to be broke, have no money",
@@ -1949,6 +2047,41 @@
   "id": "d696e980d6",
   "es": "tener mucho morro / mucha jeta",
   "en": "to have a lot of nerve, be cheeky",
+  "src": "Expressions",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "d22a0871cc",
+  "es": "saltar los plomos",
+  "en": "the fuses to blow / power trips out",
+  "src": "Expressions",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "20047ddd26",
+  "es": "ir a toda pastilla / a todo gas",
+  "en": "to go at full speed",
+  "src": "Expressions",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "9acb7a76e7",
+  "es": "echar un vistazo",
+  "en": "to take a quick look",
+  "src": "Expressions",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "17a66202e0",
+  "es": "poner pegas",
+  "en": "to raise objections, find fault",
+  "src": "Expressions",
+  "date": "2026-09-08"
+ },
+ {
+  "id": "a1cf00f644",
+  "es": "andarse con rodeos",
+  "en": "to beat around the bush",
   "src": "Expressions",
   "date": "2026-09-08"
  },
@@ -2117,6 +2250,13 @@
   "id": "aab1ee6927",
   "es": "el alojamiento",
   "en": "accommodation, lodging",
+  "src": "Vocab",
+  "date": "2026-09-15"
+ },
+ {
+  "id": "2fc850fcaa",
+  "es": "agridulce",
+  "en": "bittersweet; sweet-and-sour",
   "src": "Vocab",
   "date": "2026-09-15"
  },
@@ -2366,6 +2506,13 @@
   "date": "2026-09-29"
  },
  {
+  "id": "d826b8df6a",
+  "es": "blando",
+  "en": "soft (not firm)",
+  "src": "Vocab",
+  "date": "2026-09-29"
+ },
+ {
   "id": "a2dd73a975",
   "es": "la goma (del pelo)",
   "en": "hair tie",
@@ -2376,6 +2523,20 @@
   "id": "f5ca4bf01e",
   "es": "rígido",
   "en": "rigid",
+  "src": "Vocab",
+  "date": "2026-09-29"
+ },
+ {
+  "id": "bf418810e8",
+  "es": "liso",
+  "en": "smooth",
+  "src": "Vocab",
+  "date": "2026-09-29"
+ },
+ {
+  "id": "c3aaf73123",
+  "es": "rugoso",
+  "en": "rough, uneven (texture)",
   "src": "Vocab",
   "date": "2026-09-29"
  },
@@ -2432,76 +2593,6 @@
   "id": "56aa866c88",
   "es": "el terciopelo",
   "en": "velvet",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "d1760e5095",
-  "es": "la limpieza",
-  "en": "cleaning, cleanliness",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "2699e87f3c",
-  "es": "ordenado",
-  "en": "tidy, organized",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "59e818a8b5",
-  "es": "mugriento",
-  "en": "filthy, grimy",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "1fbaabe7b4",
-  "es": "abarrotado",
-  "en": "packed, crammed",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "feddf7d7bf",
-  "es": "fregar",
-  "en": "to mop; to wash (dishes)",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "db6553d3f6",
-  "es": "regar",
-  "en": "to water (plants)",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "5e0fbef9dd",
-  "es": "petado",
-  "en": "packed, completely full (colloquial)",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "4aa025f539",
-  "es": "andar",
-  "en": "to walk",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "7410a6e1a5",
-  "es": "cojear",
-  "en": "to limp",
-  "src": "Vocab",
-  "date": "2026-09-29"
- },
- {
-  "id": "33bf656800",
-  "es": "tropezar con",
-  "en": "to trip over / stumble on",
   "src": "Vocab",
   "date": "2026-09-29"
  },
@@ -2604,34 +2695,6 @@
   "date": "2026-09-29"
  },
  {
-  "id": "20047ddd26",
-  "es": "ir a toda pastilla / a todo gas",
-  "en": "to go at full speed",
-  "src": "Expressions",
-  "date": "2026-09-29"
- },
- {
-  "id": "9acb7a76e7",
-  "es": "echar un vistazo",
-  "en": "to take a quick look",
-  "src": "Expressions",
-  "date": "2026-09-29"
- },
- {
-  "id": "17a66202e0",
-  "es": "poner pegas",
-  "en": "to raise objections, find fault",
-  "src": "Expressions",
-  "date": "2026-09-29"
- },
- {
-  "id": "a1cf00f644",
-  "es": "andarse con rodeos",
-  "en": "to beat around the bush",
-  "src": "Expressions",
-  "date": "2026-09-29"
- },
- {
   "id": "6a756c4345",
   "es": "la estafa",
   "en": "scam, fraud",
@@ -2695,102 +2758,11 @@
   "date": "2026-10-02"
  },
  {
-  "id": "2f510f2919",
-  "es": "el intercomunicador",
-  "en": "intercom",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
-  "id": "4dfa96f97b",
-  "es": "disimular",
-  "en": "to hide one's feelings, act as if nothing's up (brief moments)",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
-  "id": "da5b0a47ed",
-  "es": "el apaño",
-  "en": "quick fix, temporary solution",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
-  "id": "e8547fc47f",
-  "es": "apañar",
-  "en": "to fix up, patch together",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
-  "id": "266b075cf6",
-  "es": "tergiversar",
-  "en": "to distort, twist (words/facts)",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
-  "id": "b2ba69ad66",
-  "es": "la pulla",
-  "en": "a dig, barb",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
-  "id": "4d4d766bbc",
-  "es": "morder",
-  "en": "to bite",
-  "src": "Vocab",
-  "date": "2026-10-02"
- },
- {
   "id": "66107be094",
   "es": "Imperfect of oler (3rd sing.)?",
   "en": "olía (e.g. olía mal = it smelled bad)",
   "src": "Grammar",
   "date": "2026-10-02"
- },
- {
-  "id": "3dab49526e",
-  "es": "fingir vs disimular?",
-  "en": "fingir = pretend something over time; disimular = hide what you feel in the moment",
-  "src": "Grammar",
-  "date": "2026-10-02"
- },
- {
-  "id": "81eaf69fae",
-  "es": "tener doble rasero",
-  "en": "to have double standards",
-  "src": "Expressions",
-  "date": "2026-10-02"
- },
- {
-  "id": "db36e804b0",
-  "es": "salir del paso",
-  "en": "to get by / get out of a tight spot",
-  "src": "Expressions",
-  "date": "2026-10-02"
- },
- {
-  "id": "1e0fa81e5d",
-  "es": "tergiversar las palabras",
-  "en": "to twist someone's words",
-  "src": "Expressions",
-  "date": "2026-10-02"
- },
- {
-  "id": "9139e27dad",
-  "es": "morderse la lengua",
-  "en": "to bite one's tongue",
-  "src": "Expressions",
-  "date": "2026-10-02"
- },
- {
-  "id": "88f75920d8",
-  "es": "doblado/a",
-  "en": "(slang) very drunk, can't stand up",
-  "src": "Vocab",
-  "date": "2026-10-05"
  },
  {
   "id": "bcdc147e8a",
@@ -2828,6 +2800,13 @@
   "date": "2026-10-05"
  },
  {
+  "id": "88f75920d8",
+  "es": "doblado/a",
+  "en": "(slang) very drunk, can't stand up",
+  "src": "Vocab",
+  "date": "2026-10-05"
+ },
+ {
   "id": "f481214a43",
   "es": "What does soler + infinitive express?",
   "en": "A habitual action: suele llegar tarde = he usually arrives late",
@@ -2839,13 +2818,6 @@
   "es": "Present of soler (yo/tú/él)?",
   "en": "suelo / sueles / suele",
   "src": "Grammar",
-  "date": "2026-10-05"
- },
- {
-  "id": "da703289ca",
-  "es": "ir ciego",
-  "en": "(slang) to be blind drunk, wasted",
-  "src": "Expressions",
   "date": "2026-10-05"
  },
  {
@@ -2912,25 +2884,95 @@
   "date": "2026-10-05"
  },
  {
-  "id": "e4a224d621",
-  "es": "Irlanda",
-  "en": "Ireland (not 'Irlandia')",
+  "id": "da703289ca",
+  "es": "ir ciego",
+  "en": "(slang) to be blind drunk, wasted",
+  "src": "Expressions",
+  "date": "2026-10-05"
+ },
+ {
+  "id": "8360de326b",
+  "es": "la llovizna",
+  "en": "drizzle",
   "src": "Vocab",
-  "date": "2026-10-07"
+  "date": "2026-10-16"
  },
  {
-  "id": "bb4933ab0c",
-  "es": "el choque cultural",
-  "en": "culture shock",
-  "src": "Expressions",
-  "date": "2026-10-07"
+  "id": "f57def8d04",
+  "es": "el rayo",
+  "en": "lightning bolt (strike)",
+  "src": "Vocab",
+  "date": "2026-10-16"
  },
  {
-  "id": "0f816c62f1",
-  "es": "la música de despecho",
-  "en": "heartbreak / spite music (songs about being dumped)",
-  "src": "Expressions",
-  "date": "2026-10-07"
+  "id": "b9ba305a74",
+  "es": "el relámpago",
+  "en": "lightning flash",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "950244928f",
+  "es": "la DANA",
+  "en": "cut-off low causing torrential storms (often red alert)",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "d10b07ccd7",
+  "es": "la ventisca",
+  "en": "blizzard",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "5ccef2e803",
+  "es": "la ola de calor",
+  "en": "heat wave",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "f2700ab1fe",
+  "es": "bochornoso",
+  "en": "muggy, sultry",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "00c18dcf3a",
+  "es": "pegajoso",
+  "en": "sticky",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "64552b9db4",
+  "es": "el estrés térmico",
+  "en": "heat stress",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "c96b6e5780",
+  "es": "la sequía",
+  "en": "drought",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "31fbecaa08",
+  "es": "la escasez",
+  "en": "shortage, scarcity",
+  "src": "Vocab",
+  "date": "2026-10-16"
+ },
+ {
+  "id": "8ddf3ff194",
+  "es": "la tormenta de granizo",
+  "en": "hailstorm",
+  "src": "Vocab",
+  "date": "2026-10-16"
  },
  {
   "id": "e5ab7fa0a9",
@@ -2989,83 +3031,6 @@
   "date": "2026-10-16"
  },
  {
-  "id": "8360de326b",
-  "es": "la llovizna",
-  "en": "drizzle",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "f57def8d04",
-  "es": "el rayo",
-  "en": "lightning bolt (strike)",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "b9ba305a74",
-  "es": "el relámpago",
-  "en": "lightning flash",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "950244928f",
-  "es": "la DANA",
-  "en": "cut-off low causing torrential storms (often red alert)",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "d10b07ccd7",
-  "es": "la ventisca",
-  "en": "blizzard",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "5ccef2e803",
-  "es": "la ola de calor",
-  "en": "heat wave",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "f2700ab1fe",
-  "es": "bochornoso",
-  "en": "muggy, sultry",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "64552b9db4",
-  "es": "el estrés térmico",
-  "en": "heat stress",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "c96b6e5780",
-  "es": "la sequía",
-  "en": "drought",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "31fbecaa08",
-  "es": "la escasez",
-  "en": "shortage, scarcity",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
-  "id": "8ddf3ff194",
-  "es": "la tormenta de granizo",
-  "en": "hailstorm",
-  "src": "Vocab",
-  "date": "2026-10-16"
- },
- {
   "id": "54b207120b",
   "es": "hace bochorno",
   "en": "it's muggy",
@@ -3115,13 +3080,6 @@
   "date": "2026-10-19"
  },
  {
-  "id": "3772957d0f",
-  "es": "saltar",
-  "en": "to jump",
-  "src": "Vocab",
-  "date": "2026-10-19"
- },
- {
   "id": "baf187a469",
   "es": "soltar",
   "en": "to release, let go; to blurt out",
@@ -3140,6 +3098,62 @@
   "es": "entrometerse",
   "en": "to meddle, butt in (giving opinions without all the info)",
   "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "2f510f2919",
+  "es": "el intercomunicador",
+  "en": "intercom",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "4dfa96f97b",
+  "es": "disimular",
+  "en": "to hide one's feelings, act as if nothing's up (brief moments)",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "da5b0a47ed",
+  "es": "el apaño",
+  "en": "quick fix, temporary solution",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "e8547fc47f",
+  "es": "apañar",
+  "en": "to fix up, patch together",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "266b075cf6",
+  "es": "tergiversar",
+  "en": "to distort, twist (words/facts)",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "b2ba69ad66",
+  "es": "la pulla",
+  "en": "a dig, barb",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "4d4d766bbc",
+  "es": "morder",
+  "en": "to bite",
+  "src": "Vocab",
+  "date": "2026-10-19"
+ },
+ {
+  "id": "3dab49526e",
+  "es": "fingir vs disimular?",
+  "en": "fingir = pretend something over time; disimular = hide what you feel in the moment",
+  "src": "Grammar",
   "date": "2026-10-19"
  },
  {
@@ -3192,39 +3206,32 @@
   "date": "2026-10-19"
  },
  {
-  "id": "52ca5a06ef",
-  "es": "el anillo",
-  "en": "ring (for a finger)",
-  "src": "Vocab",
-  "date": "2026-11-13"
+  "id": "81eaf69fae",
+  "es": "tener doble rasero",
+  "en": "to have double standards",
+  "src": "Expressions",
+  "date": "2026-10-19"
  },
  {
-  "id": "6d4e0b7cec",
-  "es": "la sortija",
-  "en": "ring, usually with a stone (wedding ring = la alianza)",
-  "src": "Vocab",
-  "date": "2026-11-13"
+  "id": "db36e804b0",
+  "es": "salir del paso",
+  "en": "to get by / get out of a tight spot",
+  "src": "Expressions",
+  "date": "2026-10-19"
  },
  {
-  "id": "2c0c2cdcb7",
-  "es": "el capricho",
-  "en": "whim",
-  "src": "Vocab",
-  "date": "2026-11-13"
+  "id": "1e0fa81e5d",
+  "es": "tergiversar las palabras",
+  "en": "to twist someone's words",
+  "src": "Expressions",
+  "date": "2026-10-19"
  },
  {
-  "id": "80e59f694e",
-  "es": "el pincel",
-  "en": "paintbrush (artist's)",
-  "src": "Vocab",
-  "date": "2026-11-13"
- },
- {
-  "id": "3529e724cf",
-  "es": "el postureo",
-  "en": "posing, showing off for appearances",
-  "src": "Vocab",
-  "date": "2026-11-13"
+  "id": "9139e27dad",
+  "es": "morderse la lengua",
+  "en": "to bite one's tongue",
+  "src": "Expressions",
+  "date": "2026-10-19"
  },
  {
   "id": "ba61df85a5",
@@ -3353,24 +3360,38 @@
   "date": "2026-11-13"
  },
  {
-  "id": "0b540284c6",
-  "es": "ir hecho un pincel",
-  "en": "to be dressed to the nines, very well dressed (pincel = paintbrush)",
-  "src": "Expressions",
+  "id": "80e59f694e",
+  "es": "el pincel",
+  "en": "paintbrush (artist's)",
+  "src": "Vocab",
   "date": "2026-11-13"
  },
  {
-  "id": "02b0919852",
-  "es": "ser esclavo de las marcas",
-  "en": "to be a slave to brands, brand-obsessed",
-  "src": "Expressions",
+  "id": "3529e724cf",
+  "es": "el postureo",
+  "en": "posing, showing off for appearances",
+  "src": "Vocab",
   "date": "2026-11-13"
  },
  {
-  "id": "f671d05098",
-  "es": "ir de postureo",
-  "en": "to show off, dress up to be seen (postureo = posing)",
-  "src": "Expressions",
+  "id": "52ca5a06ef",
+  "es": "el anillo",
+  "en": "ring (finger)",
+  "src": "Vocab",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "6d4e0b7cec",
+  "es": "la sortija",
+  "en": "ring (usually ornate, with a stone)",
+  "src": "Vocab",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "2c0c2cdcb7",
+  "es": "el capricho",
+  "en": "whim; treat/indulgence",
+  "src": "Vocab",
   "date": "2026-11-13"
  },
  {
@@ -3384,6 +3405,27 @@
   "id": "7c1b8d47d7",
   "es": "estar en bancarrota",
   "en": "to be bankrupt",
+  "src": "Expressions",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "0b540284c6",
+  "es": "ir hecho un pincel",
+  "en": "to be dressed to the nines",
+  "src": "Expressions",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "02b0919852",
+  "es": "ser esclavo de las marcas",
+  "en": "to be a slave to brands, brand-obsessed",
+  "src": "Expressions",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "f671d05098",
+  "es": "ir de postureo",
+  "en": "to go out posing/showing off (dressing up to be seen)",
   "src": "Expressions",
   "date": "2026-11-13"
  },
@@ -3418,7 +3460,7 @@
  {
   "id": "3877560369",
   "es": "el tufo",
-  "en": "whiff, pungent smell",
+  "en": "whiff, pungent (bad) smell",
   "src": "Vocab",
   "date": "2026-11-16"
  },
@@ -3460,182 +3502,14 @@
  {
   "id": "0910b5f77c",
   "es": "aromatizar",
-  "en": "to scent, add aroma to",
+  "en": "to scent, add aroma",
   "src": "Vocab",
   "date": "2026-11-16"
  },
  {
   "id": "9ba94b05d1",
   "es": "perfumar",
-  "en": "to perfume",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "e838007e38",
-  "es": "dulzón",
-  "en": "sickly sweet",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "10ffa12624",
-  "es": "penetrante",
-  "en": "penetrating, pungent",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "fda924aea1",
-  "es": "rancio",
-  "en": "rancid, stale",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "5c4627345f",
-  "es": "soso",
-  "en": "bland, lacking salt/flavour; (person) dull",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "fcb614f71b",
-  "es": "insípido",
-  "en": "tasteless, insipid",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "bfcf763021",
-  "es": "empalagoso",
-  "en": "cloying, overly sweet",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "05b5f03983",
-  "es": "aceitoso",
-  "en": "oily",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "37ae77e29e",
-  "es": "grasoso",
-  "en": "greasy, fatty",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "2b73d4883d",
-  "es": "agrio",
-  "en": "sour",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "dfde79ff13",
-  "es": "amargo",
-  "en": "bitter",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "2fc850fcaa",
-  "es": "agridulce",
-  "en": "sweet and sour; bittersweet",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "5b4b4e661e",
-  "es": "aterciopelado",
-  "en": "velvety",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "9bcb051419",
-  "es": "sedoso",
-  "en": "silky",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "bf418810e8",
-  "es": "liso",
-  "en": "smooth",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "c3aaf73123",
-  "es": "rugoso",
-  "en": "rough, wrinkled",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "00c18dcf3a",
-  "es": "pegajoso",
-  "en": "sticky",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "9c1d60710d",
-  "es": "viscoso",
-  "en": "slimy",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "12a47c359c",
-  "es": "tierno",
-  "en": "tender (food)",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "0103d91ebb",
-  "es": "derretido",
-  "en": "melted",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "d826b8df6a",
-  "es": "blando",
-  "en": "soft (like potatoes)",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "06866cb741",
-  "es": "borroso",
-  "en": "blurry",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "0c412ff1ed",
-  "es": "estridente",
-  "en": "shrill, very loud",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "528935beb1",
-  "es": "agudo",
-  "en": "high-pitched",
-  "src": "Vocab",
-  "date": "2026-11-16"
- },
- {
-  "id": "1cc18573e3",
-  "es": "susurrante",
-  "en": "whispering, hushed",
+  "en": "to perfume, scent",
   "src": "Vocab",
   "date": "2026-11-16"
  },
@@ -3643,6 +3517,13 @@
   "id": "b7b918eec6",
   "es": "dulzón/dulzona",
   "en": "overly sweet, sickly sweet",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "10ffa12624",
+  "es": "penetrante",
+  "en": "penetrating, strong (smell)",
   "src": "Vocab",
   "date": "2026-11-16"
  },
@@ -3703,6 +3584,132 @@
   "date": "2026-11-16"
  },
  {
+  "id": "5b4b4e661e",
+  "es": "aterciopelado",
+  "en": "velvety",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "9bcb051419",
+  "es": "sedoso",
+  "en": "silky",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "9c1d60710d",
+  "es": "viscoso",
+  "en": "viscous, slimy",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "12a47c359c",
+  "es": "tierno",
+  "en": "tender (food)",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "0103d91ebb",
+  "es": "derretido",
+  "en": "melted",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "06866cb741",
+  "es": "borroso",
+  "en": "blurry",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "0c412ff1ed",
+  "es": "estridente",
+  "en": "shrill, strident",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "528935beb1",
+  "es": "agudo",
+  "en": "high-pitched",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "1cc18573e3",
+  "es": "susurrante",
+  "en": "whispering",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "e838007e38",
+  "es": "dulzón",
+  "en": "sickly sweet",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "fda924aea1",
+  "es": "rancio",
+  "en": "rancid, stale",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "5c4627345f",
+  "es": "soso",
+  "en": "bland, lacking salt/flavour; (person) dull",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "fcb614f71b",
+  "es": "insípido",
+  "en": "tasteless, insipid",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "bfcf763021",
+  "es": "empalagoso",
+  "en": "cloying, overly sweet",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "05b5f03983",
+  "es": "aceitoso",
+  "en": "oily",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "37ae77e29e",
+  "es": "grasoso",
+  "en": "greasy, fatty",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "2b73d4883d",
+  "es": "agrio",
+  "en": "sour",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "dfde79ff13",
+  "es": "amargo",
+  "en": "bitter",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
   "id": "ee503c2d1f",
   "es": "la capital",
   "en": "capital city",
@@ -3712,7 +3719,7 @@
  {
   "id": "b080e905eb",
   "es": "el capital",
-  "en": "capital, money",
+  "en": "capital (money)",
   "src": "Vocab",
   "date": "2026-11-20"
  },
@@ -3747,21 +3754,21 @@
  {
   "id": "3e7ba5db85",
   "es": "el pendiente",
-  "en": "earring (aretes in Latin America)",
+  "en": "earring",
   "src": "Vocab",
   "date": "2026-11-20"
  },
  {
   "id": "427d1e067e",
   "es": "la pendiente",
-  "en": "slope, incline",
+  "en": "slope",
   "src": "Vocab",
   "date": "2026-11-20"
  },
  {
   "id": "01afdae682",
   "es": "el frente",
-  "en": "front",
+  "en": "front (weather/military)",
   "src": "Vocab",
   "date": "2026-11-20"
  },
@@ -3796,7 +3803,7 @@
  {
   "id": "b90aade9d8",
   "es": "la policía",
-  "en": "the police (institution)",
+  "en": "the police (force)",
   "src": "Vocab",
   "date": "2026-11-20"
  },
@@ -3810,112 +3817,21 @@
  {
   "id": "7450cc2d6b",
   "es": "la cólera",
-  "en": "anger, rage",
+  "en": "rage, anger",
   "src": "Vocab",
   "date": "2026-11-20"
  },
  {
   "id": "aff3ee1f66",
   "es": "el mañana",
-  "en": "the future, tomorrow",
+  "en": "the future, tomorrow (abstract)",
   "src": "Vocab",
   "date": "2026-11-20"
  },
  {
   "id": "7d95da4463",
   "es": "la mañana",
-  "en": "the morning",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "627faa6e95",
-  "es": "el radio",
-  "en": "radius",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "feeade1a40",
-  "es": "la radio",
-  "en": "the radio",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "3646cfe788",
-  "es": "el pico",
-  "en": "peak; beak; a quick kiss (piquito)",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "76090a5d0c",
-  "es": "mono / mona",
-  "en": "cute",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "ea22328533",
-  "es": "la caña",
-  "en": "small draft beer",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "874635d69b",
-  "es": "el altavoz",
-  "en": "loudspeaker",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "5fc5452bec",
-  "es": "el cachito",
-  "en": "small piece, a bit",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "673853db58",
-  "es": "la fresa",
-  "en": "strawberry; (Mexico/Colombia) posh, preppy person",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "77c21dff41",
-  "es": "la guagua",
-  "en": "bus (Canarias, Caribbean)",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "d2b15bf1d4",
-  "es": "el ave / el pájaro",
-  "en": "bird",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "e45070c5fb",
-  "es": "el loro",
-  "en": "parrot",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "2f5864797a",
-  "es": "la cotorra argentina",
-  "en": "monk parakeet (the green ones all over Madrid)",
-  "src": "Vocab",
-  "date": "2026-11-20"
- },
- {
-  "id": "165a6b9500",
-  "es": "tirar",
-  "en": "to throw; to throw away (= echar, lanzar)",
+  "en": "morning",
   "src": "Vocab",
   "date": "2026-11-20"
  },
@@ -3927,9 +3843,51 @@
   "date": "2026-11-20"
  },
  {
+  "id": "ea22328533",
+  "es": "la caña",
+  "en": "small draught beer",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "874635d69b",
+  "es": "el altavoz",
+  "en": "loudspeaker",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
   "id": "66799308a5",
   "es": "la bomba",
   "en": "bomb; something sensational",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "5fc5452bec",
+  "es": "el cachito",
+  "en": "small piece, little bit",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "3646cfe788",
+  "es": "el pico",
+  "en": "peak; beak",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "feeade1a40",
+  "es": "la radio",
+  "en": "radio",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "627faa6e95",
+  "es": "el radio",
+  "en": "radius",
   "src": "Vocab",
   "date": "2026-11-20"
  },
@@ -3948,6 +3906,13 @@
   "date": "2026-11-20"
  },
  {
+  "id": "165a6b9500",
+  "es": "tirar",
+  "en": "to throw; to throw away",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
   "id": "b7c450d6c1",
   "es": "lanzar",
   "en": "to throw, launch",
@@ -3962,9 +3927,23 @@
   "date": "2026-11-20"
  },
  {
+  "id": "673853db58",
+  "es": "la fresa",
+  "en": "strawberry",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
   "id": "5a610651f6",
   "es": "fresa",
   "en": "posh, preppy person (Mexico/Colombia)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "77c21dff41",
+  "es": "la guagua",
+  "en": "bus (Canarias, Caribbean)",
   "src": "Vocab",
   "date": "2026-11-20"
  },
@@ -3978,6 +3957,34 @@
  {
   "id": "24513215b4",
   "es": "el pájaro",
+  "en": "bird",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "e45070c5fb",
+  "es": "el loro",
+  "en": "parrot",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "2f5864797a",
+  "es": "la cotorra argentina",
+  "en": "monk parakeet",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "76090a5d0c",
+  "es": "mono / mona",
+  "en": "cute",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "d2b15bf1d4",
+  "es": "el ave / el pájaro",
   "en": "bird",
   "src": "Vocab",
   "date": "2026-11-20"
@@ -3997,20 +4004,6 @@
   "date": "2026-11-20"
  },
  {
-  "id": "a6a4c82bb9",
-  "es": "¡es la bomba!",
-  "en": "it's amazing, extraordinary",
-  "src": "Expressions",
-  "date": "2026-11-20"
- },
- {
-  "id": "afda360ad4",
-  "es": "buen rollo",
-  "en": "good vibes (rollo = vibe, mood)",
-  "src": "Expressions",
-  "date": "2026-11-20"
- },
- {
   "id": "7945ce9049",
   "es": "montar en cólera",
   "en": "to fly into a rage",
@@ -4020,7 +4013,7 @@
  {
   "id": "064150393b",
   "es": "dar caña",
-  "en": "to push hard, work hard; give it some welly",
+  "en": "to push hard / give someone a hard time",
   "src": "Expressions",
   "date": "2026-11-20"
  },
@@ -4046,9 +4039,30 @@
   "date": "2026-11-20"
  },
  {
+  "id": "a6a4c82bb9",
+  "es": "¡es la bomba!",
+  "en": "it's amazing, extraordinary",
+  "src": "Expressions",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "afda360ad4",
+  "es": "buen rollo",
+  "en": "good vibes (rollo = vibe, mood)",
+  "src": "Expressions",
+  "date": "2026-11-20"
+ },
+ {
   "id": "95feaebf03",
   "es": "la hucha",
   "en": "piggy bank",
+  "src": "Vocab",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "a7c4efe6bc",
+  "es": "la meta",
+  "en": "goal",
   "src": "Vocab",
   "date": "2026-11-23"
  },
@@ -4069,15 +4083,50 @@
  {
   "id": "7f40f5441e",
   "es": "cabezota",
-  "en": "pigheaded, stubborn",
+  "en": "pig-headed, stubborn",
   "src": "Vocab",
   "date": "2026-11-23"
  },
  {
-  "id": "a7c4efe6bc",
-  "es": "la meta",
-  "en": "goal",
-  "src": "Vocab",
+  "id": "b11f94a46e",
+  "es": "Futuro compuesto (futuro perfecto) of haber?",
+  "en": "habré, habrás, habrá, habremos, habréis, habrán + participle (-ado/-ido)",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "dcd54a6e42",
+  "es": "Model sentence with futuro compuesto",
+  "en": "Dentro de cinco años habré cumplido muchas de mis metas",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "22a1183ea5",
+  "es": "'Cuando haya llegado' vs 'habré llegado'?",
+  "en": "Cuando + haya llegado (subjunctive) = less certain/conditional on arriving; A las 15:00 habré llegado (indicative) = more certain prediction",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "780a9469e2",
+  "es": "Futuro de probabilidad?",
+  "en": "Future (or future perfect) used to guess about the present/recent past: Estará en casa (he's probably home); Habrá llegado ya (he's probably arrived)",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "9b1037b0d4",
+  "es": "Pluscuamperfecto de subjuntivo of haber (yo/tú/él/nos/vos/ellos)?",
+  "en": "hubiera/hubiese, hubieras/hubieses, hubiera/hubiese, hubiéramos/hubiésemos, hubierais/hubieseis, hubieran/hubiesen + participle",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "508ebbc0ad",
+  "es": "Structure for impossible past conditions?",
+  "en": "Si + pluscuamperfecto de subjuntivo, condicional compuesto: Si me hubieras avisado, habría ido contigo",
+  "src": "Grammar",
   "date": "2026-11-23"
  },
  {
@@ -4123,48 +4172,6 @@
   "date": "2026-11-23"
  },
  {
-  "id": "9b1037b0d4",
-  "es": "Pluscuamperfecto de subjuntivo of haber (yo/tú/él/nos/vos/ellos)?",
-  "en": "hubiera/hubiese, hubieras/hubieses, hubiera/hubiese, hubiéramos/hubiésemos, hubierais/hubieseis, hubieran/hubiesen + participle",
-  "src": "Grammar",
-  "date": "2026-11-23"
- },
- {
-  "id": "508ebbc0ad",
-  "es": "Structure for impossible past conditions?",
-  "en": "Si + pluscuamperfecto de subjuntivo, condicional compuesto: Si me hubieras avisado, habría ido contigo",
-  "src": "Grammar",
-  "date": "2026-11-23"
- },
- {
-  "id": "b11f94a46e",
-  "es": "Futuro compuesto (futuro perfecto) of haber?",
-  "en": "habré, habrás, habrá, habremos, habréis, habrán + participle (-ado/-ido)",
-  "src": "Grammar",
-  "date": "2026-11-23"
- },
- {
-  "id": "dcd54a6e42",
-  "es": "Model sentence with futuro compuesto",
-  "en": "Dentro de cinco años habré cumplido muchas de mis metas",
-  "src": "Grammar",
-  "date": "2026-11-23"
- },
- {
-  "id": "22a1183ea5",
-  "es": "'Cuando haya llegado' vs 'habré llegado'?",
-  "en": "Cuando + haya llegado (subjunctive) = less certain/conditional on arriving; A las 15:00 habré llegado (indicative) = more certain prediction",
-  "src": "Grammar",
-  "date": "2026-11-23"
- },
- {
-  "id": "780a9469e2",
-  "es": "Futuro de probabilidad?",
-  "en": "Future (or future perfect) used to guess about the present/recent past: Estará en casa (he's probably home); Habrá llegado ya (he's probably arrived)",
-  "src": "Grammar",
-  "date": "2026-11-23"
- },
- {
   "id": "0dbc7c8311",
   "es": "dentro de cinco años",
   "en": "in five years' time",
@@ -4172,93 +4179,16 @@
   "date": "2026-11-23"
  },
  {
-  "id": "07be840eb0",
-  "es": "parecido",
-  "en": "similar; (n.) a resemblance",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "f19af26344",
-  "es": "el estropicio",
-  "en": "a breakage, a mess (when things get broken)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "4ee32e8f4b",
-  "es": "el cayetano / la cayetana",
-  "en": "posh, old-money type (Madrid slang, pejorative)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "edfeafb056",
-  "es": "la pasta",
-  "en": "money (Spain; lana in Mexico)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "141c885ea1",
-  "es": "la lana",
-  "en": "money (Mexico, Latin America)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "e16f5048be",
-  "es": "el desparpajo",
-  "en": "self-assurance, ease, confidence (tener desparpajo)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "be531698ad",
-  "es": "la chapuza",
-  "en": "a botched job, shoddy work",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "9eed8f4653",
-  "es": "el chanchullo",
-  "en": "a shady deal, scam",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "3ca1eef516",
-  "es": "el trapicheo",
-  "en": "small-time dodgy dealing (often drugs)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "9ad1c8965a",
-  "es": "la tertulia",
-  "en": "an informal discussion group, a casual chat",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "0085181b57",
-  "es": "el desmadre",
-  "en": "chaos, a situation out of control",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
-  "id": "447c5213a4",
-  "es": "la picaresca",
-  "en": "roguery, getting by with clever tricks (Spanish cultural trope)",
-  "src": "Vocab",
-  "date": "2026-11-30"
- },
- {
   "id": "d21590c93f",
   "es": "la mirada",
   "en": "look, glance",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "07be840eb0",
+  "es": "parecido",
+  "en": "similar",
   "src": "Vocab",
   "date": "2026-11-30"
  },
@@ -4270,6 +4200,13 @@
   "date": "2026-11-30"
  },
  {
+  "id": "141c885ea1",
+  "es": "la lana",
+  "en": "money (Latin America, colloquial)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
   "id": "dda3513aa7",
   "es": "el montadito",
   "en": "small open sandwich tapa (100 Montaditos = chain)",
@@ -4277,9 +4214,58 @@
   "date": "2026-11-30"
  },
  {
+  "id": "e16f5048be",
+  "es": "el desparpajo",
+  "en": "self-assurance, nerve, ease",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "be531698ad",
+  "es": "la chapuza",
+  "en": "botched job",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "9eed8f4653",
+  "es": "el chanchullo",
+  "en": "shady deal, scam",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "3ca1eef516",
+  "es": "el trapicheo",
+  "en": "small-time (shady) dealing",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
   "id": "bfa3a5e028",
   "es": "el trapichero",
   "en": "small-time dealer",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "9ad1c8965a",
+  "es": "la tertulia",
+  "en": "informal discussion group / chat",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "0085181b57",
+  "es": "el desmadre",
+  "en": "chaos, out-of-control situation",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "447c5213a4",
+  "es": "la picaresca",
+  "en": "roguery, getting by through cunning",
   "src": "Vocab",
   "date": "2026-11-30"
  },
@@ -4294,6 +4280,20 @@
   "id": "c619707c6c",
   "es": "parir",
   "en": "to give birth",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "f19af26344",
+  "es": "el estropicio",
+  "en": "a breakage, a mess (when things get broken)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "4ee32e8f4b",
+  "es": "el cayetano / la cayetana",
+  "en": "posh, old-money type (Madrid slang, pejorative)",
   "src": "Vocab",
   "date": "2026-11-30"
  },
@@ -4319,65 +4319,23 @@
   "date": "2026-11-30"
  },
  {
-  "id": "de518a79f5",
-  "es": "malas miradas",
-  "en": "dirty looks",
+  "id": "bcd2114b06",
+  "es": "echar malas miradas",
+  "en": "to give dirty looks",
   "src": "Expressions",
   "date": "2026-11-30"
  },
  {
   "id": "27d7dd98ae",
   "es": "ya, ya",
-  "en": "yeah, yeah (meaning changes with tone: agreement or sarcastic disbelief)",
+  "en": "yeah, yeah (sincere or sarcastic depending on tone)",
   "src": "Expressions",
   "date": "2026-11-30"
  },
  {
   "id": "9d14f69a6d",
   "es": "tiene su aquel",
-  "en": "it has a certain something you can't explain",
-  "src": "Expressions",
-  "date": "2026-11-30"
- },
- {
-  "id": "b985f82230",
-  "es": "tú sabrás lo que haces",
-  "en": "it's your call (implies: I disagree, but suit yourself)",
-  "src": "Expressions",
-  "date": "2026-11-30"
- },
- {
-  "id": "763135ee9e",
-  "es": "de tal palo, tal astilla",
-  "en": "like father, like son (astilla = splinter)",
-  "src": "Expressions",
-  "date": "2026-11-30"
- },
- {
-  "id": "d73523f21a",
-  "es": "es para mear y no echar gota",
-  "en": "so absurd it's unbelievable (vulgar, colloquial)",
-  "src": "Expressions",
-  "date": "2026-11-30"
- },
- {
-  "id": "e092201a9e",
-  "es": "éramos pocos y parió la abuela",
-  "en": "just what we needed: a bad situation got worse (parir = to give birth)",
-  "src": "Expressions",
-  "date": "2026-11-30"
- },
- {
-  "id": "baca2126af",
-  "es": "de todo hay en la viña del Señor",
-  "en": "it takes all sorts; there are lots of odd people",
-  "src": "Expressions",
-  "date": "2026-11-30"
- },
- {
-  "id": "bcd2114b06",
-  "es": "echar malas miradas",
-  "en": "to give dirty looks",
+  "en": "it has a certain something",
   "src": "Expressions",
   "date": "2026-11-30"
  },
@@ -4399,6 +4357,48 @@
   "id": "b6f056c3da",
   "es": "tener desparpajo",
   "en": "to be self-assured, have nerve",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "b985f82230",
+  "es": "Tú sabrás lo que haces",
+  "en": "it's your call (implies disapproval)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "763135ee9e",
+  "es": "De tal palo, tal astilla",
+  "en": "like father, like son",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "e092201a9e",
+  "es": "Éramos pocos y parió la abuela",
+  "en": "as if things weren't bad enough (an added complication)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "baca2126af",
+  "es": "De todo hay en la viña del Señor",
+  "en": "it takes all sorts",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "de518a79f5",
+  "es": "malas miradas",
+  "en": "dirty looks",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "d73523f21a",
+  "es": "es para mear y no echar gota",
+  "en": "so absurd it's unbelievable (vulgar, colloquial)",
   "src": "Expressions",
   "date": "2026-11-30"
  }
