@@ -635,5 +635,621 @@
   "en": "Spain's minimum income benefit",
   "src": "Expressions",
   "date": "2026-08-11"
+ },
+ {
+  "id": "52ca5a06ef",
+  "es": "el anillo",
+  "en": "ring (for a finger)",
+  "src": "Vocab",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "6d4e0b7cec",
+  "es": "la sortija",
+  "en": "ring, usually with a stone (wedding ring = la alianza)",
+  "src": "Vocab",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "2c0c2cdcb7",
+  "es": "el capricho",
+  "en": "whim",
+  "src": "Vocab",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "0b540284c6",
+  "es": "ir hecho un pincel",
+  "en": "to be dressed to the nines, very well dressed (pincel = paintbrush)",
+  "src": "Expressions",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "02b0919852",
+  "es": "ser esclavo de las marcas",
+  "en": "to be a slave to brands, brand-obsessed",
+  "src": "Expressions",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "f671d05098",
+  "es": "ir de postureo",
+  "en": "to show off, dress up to be seen (postureo = posing)",
+  "src": "Expressions",
+  "date": "2026-11-13"
+ },
+ {
+  "id": "90eda06a2f",
+  "es": "atragantarse",
+  "en": "to choke (on food)",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "4c4e3052ee",
+  "es": "la maceta",
+  "en": "flowerpot, plant pot",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "662c18c86c",
+  "es": "el hedor",
+  "en": "stench",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "217f02bd54",
+  "es": "la pestilencia",
+  "en": "foul smell, stench",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "3877560369",
+  "es": "el tufo",
+  "en": "whiff, pungent smell",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "cbbd7a00b4",
+  "es": "la fragancia",
+  "en": "fragrance",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "c75cfa9d18",
+  "es": "la esencia",
+  "en": "essence",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "2134ae6426",
+  "es": "el olfato",
+  "en": "sense of smell",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "d727138d82",
+  "es": "olfatear",
+  "en": "to sniff",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "9d2dded36e",
+  "es": "emanar",
+  "en": "to emanate, give off",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "0910b5f77c",
+  "es": "aromatizar",
+  "en": "to scent, add aroma to",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "9ba94b05d1",
+  "es": "perfumar",
+  "en": "to perfume",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "e838007e38",
+  "es": "dulzón",
+  "en": "sickly sweet",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "10ffa12624",
+  "es": "penetrante",
+  "en": "penetrating, pungent",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "fda924aea1",
+  "es": "rancio",
+  "en": "rancid, stale",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "5c4627345f",
+  "es": "soso",
+  "en": "bland, lacking salt/flavour; (person) dull",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "fcb614f71b",
+  "es": "insípido",
+  "en": "tasteless, insipid",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "bfcf763021",
+  "es": "empalagoso",
+  "en": "cloying, overly sweet",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "05b5f03983",
+  "es": "aceitoso",
+  "en": "oily",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "37ae77e29e",
+  "es": "grasoso",
+  "en": "greasy, fatty",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "2b73d4883d",
+  "es": "agrio",
+  "en": "sour",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "dfde79ff13",
+  "es": "amargo",
+  "en": "bitter",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "2fc850fcaa",
+  "es": "agridulce",
+  "en": "sweet and sour; bittersweet",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "5b4b4e661e",
+  "es": "aterciopelado",
+  "en": "velvety",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "9bcb051419",
+  "es": "sedoso",
+  "en": "silky",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "bf418810e8",
+  "es": "liso",
+  "en": "smooth",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "c3aaf73123",
+  "es": "rugoso",
+  "en": "rough, wrinkled",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "00c18dcf3a",
+  "es": "pegajoso",
+  "en": "sticky",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "9c1d60710d",
+  "es": "viscoso",
+  "en": "slimy",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "12a47c359c",
+  "es": "tierno",
+  "en": "tender (food)",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "0103d91ebb",
+  "es": "derretido",
+  "en": "melted",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "d826b8df6a",
+  "es": "blando",
+  "en": "soft (like potatoes)",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "06866cb741",
+  "es": "borroso",
+  "en": "blurry",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "0c412ff1ed",
+  "es": "estridente",
+  "en": "shrill, very loud",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "528935beb1",
+  "es": "agudo",
+  "en": "high-pitched",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "1cc18573e3",
+  "es": "susurrante",
+  "en": "whispering, hushed",
+  "src": "Vocab",
+  "date": "2026-11-16"
+ },
+ {
+  "id": "ee503c2d1f",
+  "es": "la capital",
+  "en": "capital city",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "b080e905eb",
+  "es": "el capital",
+  "en": "capital, money",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "12a4f4430d",
+  "es": "el cometa",
+  "en": "comet",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "9eee63aa94",
+  "es": "la cometa",
+  "en": "kite",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "72a34031b6",
+  "es": "el cura",
+  "en": "priest",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "16c6aa4c13",
+  "es": "la cura",
+  "en": "cure",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "3e7ba5db85",
+  "es": "el pendiente",
+  "en": "earring (aretes in Latin America)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "427d1e067e",
+  "es": "la pendiente",
+  "en": "slope, incline",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "01afdae682",
+  "es": "el frente",
+  "en": "front",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "3040a65d71",
+  "es": "la frente",
+  "en": "forehead",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "3c6b4d8c27",
+  "es": "el guía",
+  "en": "guide (person)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "46160b05ef",
+  "es": "la guía",
+  "en": "guidebook, manual",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "c2680b2832",
+  "es": "el policía",
+  "en": "police officer",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "b90aade9d8",
+  "es": "la policía",
+  "en": "the police (institution)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "be9bcce6b8",
+  "es": "el cólera",
+  "en": "cholera",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "7450cc2d6b",
+  "es": "la cólera",
+  "en": "anger, rage",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "aff3ee1f66",
+  "es": "el mañana",
+  "en": "the future, tomorrow",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "7d95da4463",
+  "es": "la mañana",
+  "en": "the morning",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "627faa6e95",
+  "es": "el radio",
+  "en": "radius",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "feeade1a40",
+  "es": "la radio",
+  "en": "the radio",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "3646cfe788",
+  "es": "el pico",
+  "en": "peak; beak; a quick kiss (piquito)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "76090a5d0c",
+  "es": "mono / mona",
+  "en": "cute",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "ea22328533",
+  "es": "la caña",
+  "en": "small draft beer",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "874635d69b",
+  "es": "el altavoz",
+  "en": "loudspeaker",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "5fc5452bec",
+  "es": "el cachito",
+  "en": "small piece, a bit",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "673853db58",
+  "es": "la fresa",
+  "en": "strawberry; (Mexico/Colombia) posh, preppy person",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "77c21dff41",
+  "es": "la guagua",
+  "en": "bus (Canarias, Caribbean)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "d2b15bf1d4",
+  "es": "el ave / el pájaro",
+  "en": "bird",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "e45070c5fb",
+  "es": "el loro",
+  "en": "parrot",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "2f5864797a",
+  "es": "la cotorra argentina",
+  "en": "monk parakeet (the green ones all over Madrid)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "165a6b9500",
+  "es": "tirar",
+  "en": "to throw; to throw away (= echar, lanzar)",
+  "src": "Vocab",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "a6a4c82bb9",
+  "es": "¡es la bomba!",
+  "en": "it's amazing, extraordinary",
+  "src": "Expressions",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "afda360ad4",
+  "es": "buen rollo",
+  "en": "good vibes (rollo = vibe, mood)",
+  "src": "Expressions",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "7945ce9049",
+  "es": "montar en cólera",
+  "en": "to fly into a rage",
+  "src": "Expressions",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "064150393b",
+  "es": "dar caña",
+  "en": "to push hard, work hard; give it some welly",
+  "src": "Expressions",
+  "date": "2026-11-20"
+ },
+ {
+  "id": "95feaebf03",
+  "es": "la hucha",
+  "en": "piggy bank",
+  "src": "Vocab",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "a804f276d6",
+  "es": "el fracaso",
+  "en": "failure",
+  "src": "Vocab",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "00b44e004a",
+  "es": "testarudo",
+  "en": "stubborn",
+  "src": "Vocab",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "7f40f5441e",
+  "es": "cabezota",
+  "en": "pigheaded, stubborn",
+  "src": "Vocab",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "40c075f9c1",
+  "es": "Futuro compuesto: conjuga haber",
+  "en": "habré, habrás, habrá, habremos, habréis, habrán + participio (-ado/-ido)",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "8bf3633d10",
+  "es": "Dentro de cinco años habré terminado muchas de mis metas",
+  "en": "In five years I'll have finished many of my goals",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "a122ff8b89",
+  "es": "Cuando haya llegado al hotel, te llamo (¿más o menos seguro?)",
+  "en": "less certain (subjuntivo)",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "4d19ee6a48",
+  "es": "A las 15:00 habré llegado al hotel (¿más o menos seguro?)",
+  "en": "more certain (futuro compuesto)",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "11a8ec1a39",
+  "es": "Pluscuamperfecto de subjuntivo: conjuga haber",
+  "en": "hubiera/hubiese, hubieras/hubieses, hubiera/hubiese, hubiéramos/hubiésemos, hubierais/hubieseis, hubieran/hubiesen + participio",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "34c560f98b",
+  "es": "Si me hubieras avisado, habría ido contigo",
+  "en": "If you had told me, I would have gone with you (pluscuamperfecto de subjuntivo + condicional compuesto)",
+  "src": "Grammar",
+  "date": "2026-11-23"
+ },
+ {
+  "id": "0dbc7c8311",
+  "es": "dentro de cinco años",
+  "en": "in five years' time",
+  "src": "Expressions",
+  "date": "2026-11-23"
  }
 ]
