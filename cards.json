@@ -1,5 +1,957 @@
 [
  {
+  "id": "db7f30a039",
+  "es": "perezoso",
+  "en": "lazy (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "809f9a6b1a",
+  "es": "flojo",
+  "en": "lazy (colloquial, esp. Latin America); also weak, loose (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "f71da4aa20",
+  "es": "la tilde",
+  "en": "written accent mark (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "3d622a7498",
+  "es": "la sílaba",
+  "en": "syllable (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "1dab978fc3",
+  "es": "agudo (palabra aguda)",
+  "en": "word stressed on the last syllable (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "449b9e6e57",
+  "es": "llano (palabra llana)",
+  "en": "word stressed on the second-to-last syllable (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "918695308b",
+  "es": "esdrújulo (palabra esdrújula)",
+  "en": "word stressed on the third-to-last syllable (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "2f223262fa",
+  "es": "el ensayo",
+  "en": "essay; non-fiction work on a specific subject (also: rehearsal) (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "c175e38241",
+  "es": "potear",
+  "en": "to go out for drinks / bar-hop (northern Spain/Basque Country) (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "feb9c7a500",
+  "es": "el pote",
+  "en": "a glass/drink (Basque Country, as in 'ir de potes') (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "b2a0fdc168",
+  "es": "la espuela",
+  "en": "the last drink, one for the road (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "c89816d5c2",
+  "es": "el soldador",
+  "en": "welder (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "1274876c2b",
+  "es": "la jaula",
+  "en": "cage (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "9b21090cae",
+  "es": "cojo/a",
+  "en": "lame, limping (adj.) (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "aa61c790ec",
+  "es": "chungo/a",
+  "en": "dodgy, sketchy, bad (informal; people or things) (Bilbao)",
+  "src": "Vocab",
+  "date": ""
+ },
+ {
+  "id": "c0021a172d",
+  "es": "Palabras agudas: where is the stress and when do they take a tilde?",
+  "en": "stress on the last syllable; tilde if they end in n, s or a vowel (canción, café) (Bilbao)",
+  "src": "Grammar",
+  "date": ""
+ },
+ {
+  "id": "fd9419e334",
+  "es": "Palabras llanas: when do they take a tilde?",
+  "en": "stress on the penultimate; tilde if they do NOT end in n, s or a vowel (árbol, fácil) (Bilbao)",
+  "src": "Grammar",
+  "date": ""
+ },
+ {
+  "id": "c65ccfbbc3",
+  "es": "Palabras esdrújulas: when do they take a tilde?",
+  "en": "always (música, sílaba) (Bilbao)",
+  "src": "Grammar",
+  "date": ""
+ },
+ {
+  "id": "3f703882cd",
+  "es": "Do one-syllable words take a tilde?",
+  "en": "No, except the diacritic tilde that distinguishes pairs (tú/tu, él/el, sí/si, más/mas) (Bilbao)",
+  "src": "Grammar",
+  "date": ""
+ },
+ {
+  "id": "467a2a9e13",
+  "es": "tener resaca",
+  "en": "to be hungover (Bilbao)",
+  "src": "Expressions",
+  "date": ""
+ },
+ {
+  "id": "b893a54cbd",
+  "es": "ser un chorizo",
+  "en": "to be a crook/thief (corrupt) (Bilbao)",
+  "src": "Expressions",
+  "date": ""
+ },
+ {
+  "id": "4f0bcc9200",
+  "es": "hacerse el sueco / la sueca",
+  "en": "to play dumb, pretend not to hear (lit. 'act the Swede', from Suecia) (Bilbao)",
+  "src": "Expressions",
+  "date": ""
+ },
+ {
+  "id": "fe6269d7a4",
+  "es": "pachucho/a",
+  "en": "under the weather, a bit ill",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "18d958d040",
+  "es": "la bombilla",
+  "en": "light bulb",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "d174f2f3ea",
+  "es": "el lodo",
+  "en": "mud (thicker/deeper than barro)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "ad14279efd",
+  "es": "el barro",
+  "en": "mud",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "ed8b1da516",
+  "es": "el zurito",
+  "en": "small glass of beer (Basque Country)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "6817b9a461",
+  "es": "la barra (de pan)",
+  "en": "baguette, loaf of bread",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "a3bdd1a3a8",
+  "es": "la niebla",
+  "en": "fog",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "f438a3d86a",
+  "es": "la patata",
+  "en": "heart (colloquial, 'la patata')",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "941610b5ee",
+  "es": "la cala",
+  "en": "small cove / natural beach",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "50acf6c66d",
+  "es": "el mango",
+  "en": "handle (e.g. of an umbrella)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "3adf20ad9b",
+  "es": "el chucho",
+  "en": "mutt, dog (colloquial)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "f41955b92b",
+  "es": "disponer de",
+  "en": "to have, have available (formal)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "e6af71db6c",
+  "es": "carecer de",
+  "en": "to lack (formal)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "7c090558fa",
+  "es": "charlar",
+  "en": "to chat",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "70c369ecc0",
+  "es": "el trozo",
+  "en": "piece, bit",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "2046a180a9",
+  "es": "el pedazo",
+  "en": "piece, bit",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "c8675ff84d",
+  "es": "ciego/a",
+  "en": "blind",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "fa5dba8d67",
+  "es": "invidente",
+  "en": "visually impaired, blind (polite)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "ef0976c231",
+  "es": "mazado/a",
+  "en": "very strong, ripped (muscular)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "92b4a5160a",
+  "es": "la hemeroteca",
+  "en": "newspaper/periodicals archive",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "c1dae7f5e7",
+  "es": "el pomo",
+  "en": "doorknob",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "261dff4efc",
+  "es": "la cerradura",
+  "en": "lock (keyhole = el ojo de la cerradura)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "b0f7169435",
+  "es": "las rabas",
+  "en": "fried squid strips (Cantabria/Basque Country)",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "e8ec573a7a",
+  "es": "novato/a",
+  "en": "novice, beginner",
+  "src": "Vocab",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "6d7bf461af",
+  "es": "'Estar verde' + activity: two structures?",
+  "en": "estar verde en + noun (en la cocina) or estar verde + gerund (cocinando)",
+  "src": "Grammar",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "249b6c3053",
+  "es": "tener percha",
+  "en": "to have a great figure, look good in clothes",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "932028d6cf",
+  "es": "poner verde a alguien",
+  "en": "to badmouth / criticize someone",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "5bfa2f695c",
+  "es": "estar verde",
+  "en": "to be inexperienced, green",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "9af2366d5b",
+  "es": "ser un lobo con piel de cordero",
+  "en": "to be a wolf in sheep's clothing (seems good but is bad)",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "9b4550419e",
+  "es": "tener la mecha corta",
+  "en": "to have a short fuse, be impatient",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "adc3aaa9a1",
+  "es": "tener un colchón",
+  "en": "to have a (financial) cushion/safety net",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "bc159a4423",
+  "es": "estar verde en algo",
+  "en": "to be inexperienced at something (estoy verde en la cocina = estoy verde cocinando)",
+  "src": "Expressions",
+  "date": "2026-02-24"
+ },
+ {
+  "id": "f853951f8e",
+  "es": "el curro",
+  "en": "job, work (colloquial)",
+  "src": "Vocab",
+  "date": "2026-03-10"
+ },
+ {
+  "id": "a0bbb0c193",
+  "es": "currar",
+  "en": "to work (colloquial)",
+  "src": "Vocab",
+  "date": "2026-03-10"
+ },
+ {
+  "id": "6880fadc65",
+  "es": "currante",
+  "en": "hard-working; worker (colloquial)",
+  "src": "Vocab",
+  "date": "2026-03-10"
+ },
+ {
+  "id": "c420893127",
+  "es": "el/la currela",
+  "en": "worker (colloquial)",
+  "src": "Vocab",
+  "date": "2026-03-10"
+ },
+ {
+  "id": "77e742c60c",
+  "es": "la pizarra",
+  "en": "board (whiteboard/blackboard)",
+  "src": "Vocab",
+  "date": "2026-03-10"
+ },
+ {
+  "id": "fe0436d948",
+  "es": "How is 'ha pasado' often pronounced colloquially?",
+  "en": "'ha pasao' (the -d- of -ado participles is dropped in speech)",
+  "src": "Grammar",
+  "date": "2026-03-10"
+ },
+ {
+  "id": "53ee47cf48",
+  "es": "castigar",
+  "en": "to punish",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "5132aaa0d1",
+  "es": "el cristal",
+  "en": "glass pane, window",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "f0d2c96e85",
+  "es": "resolutivo",
+  "en": "decisive, good at getting things done",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "2ea65d461f",
+  "es": "maduro",
+  "en": "mature",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "1f81306bf5",
+  "es": "la carretera",
+  "en": "road",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "70dcd22b37",
+  "es": "el cromo",
+  "en": "collectible sticker/trading card",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "eefb69f774",
+  "es": "la prueba",
+  "en": "evidence, proof (also test)",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "f5d54bad76",
+  "es": "archivar el caso",
+  "en": "to close/shelve the case",
+  "src": "Vocab",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "933336dc96",
+  "es": "Ayer discutimos ___ política toda la noche.",
+  "en": "sobre / de (discutir de/sobre algo = argue about)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "dc1327648e",
+  "es": "Castigaron a Enrique ___ romper el cristal.",
+  "en": "por (cause/reason)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "a70a1e8a1d",
+  "es": "Para ser director de la empresa, es poco resolutivo — what does 'para' express?",
+  "en": "contrast with what's expected: 'for a director / considering he's director'",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "7e5643a9cb",
+  "es": "Para tener 15 años, es muy madura.",
+  "en": "para + tener X años = for someone who is X years old",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "bb613af128",
+  "es": "Hasta mi hermano comió la paella de Carlos — meaning of 'hasta'?",
+  "en": "even (incluso)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "6aeafdc8b6",
+  "es": "He llegado tarde ___ problemas en la carretera.",
+  "en": "por (cause)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "2710bf5fa4",
+  "es": "Estoy por abandonar mi trabajo — meaning of 'estar por + infinitive' (person)?",
+  "en": "to be inclined to / thinking about doing something",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "4d081e8a9c",
+  "es": "Los documentos están por firmar / El suelo está por limpiar — meaning?",
+  "en": "still to be done, pending (not yet signed/cleaned)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "c06b3fa19c",
+  "es": "Mi hijo cambia cromos ___ dinero.",
+  "en": "por (exchange)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "5ac41ad075",
+  "es": "Tenemos que poner 20 euros ___ cabeza.",
+  "en": "por (distribution: per)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "d7ddbc4c10",
+  "es": "___ falta de pruebas, el juez archivó el caso.",
+  "en": "Por (cause)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "f701947e66",
+  "es": "Laura usó el sarcasmo ___ intención ___ ofender a María.",
+  "en": "sin ... de",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "d7dd1a45de",
+  "es": "Se casaron ___ amor.",
+  "en": "por (motive)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "530f48bfc5",
+  "es": "Ayer curré ___ Luisa porque ella enfermó (worked in her place).",
+  "en": "por (on behalf of / instead of)",
+  "src": "Grammar",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "f36e4b15c2",
+  "es": "para ser + noun/inf, ...",
+  "en": "considering (he/she) is... (contrast with expectation): Para ser modelo, viste muy mal",
+  "src": "Expressions",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "3d04cbed3f",
+  "es": "por cabeza",
+  "en": "per head, each",
+  "src": "Expressions",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "1c70cab017",
+  "es": "estar en los huesos",
+  "en": "to be skin and bones",
+  "src": "Expressions",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "d8749e2c3f",
+  "es": "casarse por amor",
+  "en": "to marry for love",
+  "src": "Expressions",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "2edf642718",
+  "es": "hacer las cosas sobre la marcha",
+  "en": "to do things as you go, on the fly",
+  "src": "Expressions",
+  "date": "2026-03-17"
+ },
+ {
+  "id": "00df11e837",
+  "es": "la anécdota",
+  "en": "anecdote",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "cd914f7c1c",
+  "es": "acérrimo",
+  "en": "staunch, die-hard (supporter/enemy)",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "a2fdeaaa60",
+  "es": "espinoso",
+  "en": "thorny, tricky, controversial (topic)",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "a2a613b454",
+  "es": "el bagaje",
+  "en": "background, accumulated experience/knowledge",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "ecca0935e8",
+  "es": "saltarse",
+  "en": "to skip (a class, a rule, a step)",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "7340cffdf6",
+  "es": "la contraseña",
+  "en": "password",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "2a01b3d1bd",
+  "es": "finiquitar",
+  "en": "to settle, wrap up, close out",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "033819fe47",
+  "es": "el finiquito",
+  "en": "final settlement / severance pay on leaving a job",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "bcd6ac3244",
+  "es": "la lisonja",
+  "en": "flattery",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "44c46fdc89",
+  "es": "el reclamo",
+  "en": "lure, bait, attraction used to draw people in",
+  "src": "Vocab",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "ed9e5c861e",
+  "es": "arrimar el hombro",
+  "en": "to pitch in, lend a hand",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "53e8ae2b41",
+  "es": "ha llovido mucho (desde entonces)",
+  "en": "a lot of water under the bridge; it's been ages",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "c38d3ad15f",
+  "es": "recoger cable",
+  "en": "to backtrack, retract what one said",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "cf60377920",
+  "es": "estar curado de espanto",
+  "en": "to have seen it all, be unshockable",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "fc9f1e1fd3",
+  "es": "tener la sartén por el mango",
+  "en": "to be in control, call the shots",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "cc354fd7a3",
+  "es": "estar en el aire",
+  "en": "to be up in the air, undecided",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "cd9438e850",
+  "es": "meterse en un jardín",
+  "en": "to get oneself into a mess (usually by talking)",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "10fe6a3182",
+  "es": "ir al grano",
+  "en": "to get to the point",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "cd98a86c33",
+  "es": "irse por las ramas",
+  "en": "to beat around the bush, go off on a tangent",
+  "src": "Expressions",
+  "date": "2026-03-24"
+ },
+ {
+  "id": "926f5701a5",
+  "es": "mentiroso/a",
+  "en": "liar; lying",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "a0dfe0662a",
+  "es": "la infancia",
+  "en": "childhood",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "38ea7270b4",
+  "es": "el instituto",
+  "en": "secondary school / high school",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "8467b99342",
+  "es": "el plan casero",
+  "en": "a night in (staying at home)",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "0f17255459",
+  "es": "la discoteca",
+  "en": "nightclub",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "aa04d2e647",
+  "es": "nocturno",
+  "en": "night-owl, nocturnal (persona nocturna)",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "32797e98c2",
+  "es": "la lámpara mágica",
+  "en": "magic lamp",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "dd91fb92c8",
+  "es": "el deseo",
+  "en": "wish",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "a5ff3f6ac3",
+  "es": "los robots limpiadores",
+  "en": "cleaning robots",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "13799406a6",
+  "es": "casero",
+  "en": "homemade; homebody",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "4afc2a98cc",
+  "es": "el gimnasio de escalada",
+  "en": "climbing gym",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "0cdcad9bec",
+  "es": "grabar",
+  "en": "to record (video)",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "6fa7498890",
+  "es": "los ingredientes frescos",
+  "en": "fresh ingredients",
+  "src": "Vocab",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "af1613e5ff",
+  "es": "no soporto...",
+  "en": "I can't stand...",
+  "src": "Expressions",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "bda4d20f19",
+  "es": "mi filosofía de vida",
+  "en": "my philosophy of life",
+  "src": "Expressions",
+  "date": "2026-03-26"
+ },
+ {
+  "id": "3254755928",
+  "es": "el paquete de semillas",
+  "en": "seed packet",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "e1819723d5",
+  "es": "el pozo",
+  "en": "well (water/oil)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "0e23a26c7a",
+  "es": "ciego",
+  "en": "blind",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "6d74c70939",
+  "es": "la nuca",
+  "en": "nape, back of the neck",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "df8546a07b",
+  "es": "el ombligo",
+  "en": "belly button",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "a7a1acabcc",
+  "es": "el sobaco",
+  "en": "armpit (colloquial; formal: la axila)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "eb1a37a2df",
+  "es": "el tobillo",
+  "en": "ankle",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "bb0ab2bd83",
+  "es": "la muñeca",
+  "en": "wrist (also: doll)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "4042db4d54",
+  "es": "la muñequera",
+  "en": "wristband, wrist support",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "96dc2f35b9",
+  "es": "el collar",
+  "en": "necklace (also: dog collar)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "4f498ed9b1",
+  "es": "el tejado",
+  "en": "roof (outside)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "84d3d00129",
+  "es": "el techo",
+  "en": "ceiling (also roof in general)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "93a8b8d615",
+  "es": "el faro",
+  "en": "lighthouse (also: headlight)",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "3e890748c6",
+  "es": "vago",
+  "en": "lazy; a slacker",
+  "src": "Vocab",
+  "date": "2026-04-09"
+ },
+ {
+  "id": "4ec61813cf",
+  "es": "mucho lirili y poco lerele",
+  "en": "all talk and no action (lots of theory, little practice)",
+  "src": "Expressions",
+  "date": "2026-04-09"
+ },
+ {
   "id": "07c130ddc3",
   "es": "la anticipación",
   "en": "anticipation",
