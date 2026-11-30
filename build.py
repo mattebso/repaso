@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Parse `es :: en` lines from the Spanish Obsidian vault into cards.json, then git push."""
 import os,re,json,hashlib,subprocess,sys
-V=os.path.expanduser("~/Documents/Spanish"); R=os.path.dirname(os.path.abspath(__file__))
+V=os.path.expanduser("~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Spanish"); R=os.path.dirname(os.path.abspath(__file__))
 cards={}
 for root,_,fs in os.walk(V):
     if "/_system" in root or "/." in root: continue
