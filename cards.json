@@ -1251,5 +1251,152 @@
   "en": "in five years' time",
   "src": "Expressions",
   "date": "2026-11-23"
+ },
+ {
+  "id": "07be840eb0",
+  "es": "parecido",
+  "en": "similar; (n.) a resemblance",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "f19af26344",
+  "es": "el estropicio",
+  "en": "a breakage, a mess (when things get broken)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "4ee32e8f4b",
+  "es": "el cayetano / la cayetana",
+  "en": "posh, old-money type (Madrid slang, pejorative)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "edfeafb056",
+  "es": "la pasta",
+  "en": "money (Spain; lana in Mexico)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "141c885ea1",
+  "es": "la lana",
+  "en": "money (Mexico, Latin America)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "e16f5048be",
+  "es": "el desparpajo",
+  "en": "self-assurance, ease, confidence (tener desparpajo)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "be531698ad",
+  "es": "la chapuza",
+  "en": "a botched job, shoddy work",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "9eed8f4653",
+  "es": "el chanchullo",
+  "en": "a shady deal, scam",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "3ca1eef516",
+  "es": "el trapicheo",
+  "en": "small-time dodgy dealing (often drugs)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "9ad1c8965a",
+  "es": "la tertulia",
+  "en": "an informal discussion group, a casual chat",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "0085181b57",
+  "es": "el desmadre",
+  "en": "chaos, a situation out of control",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "447c5213a4",
+  "es": "la picaresca",
+  "en": "roguery, getting by with clever tricks (Spanish cultural trope)",
+  "src": "Vocab",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "38ec1c199c",
+  "es": "para mi sorpresa",
+  "en": "to my surprise",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "de518a79f5",
+  "es": "malas miradas",
+  "en": "dirty looks",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "27d7dd98ae",
+  "es": "ya, ya",
+  "en": "yeah, yeah (meaning changes with tone: agreement or sarcastic disbelief)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "9d14f69a6d",
+  "es": "tiene su aquel",
+  "en": "it has a certain something you can't explain",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "b985f82230",
+  "es": "tú sabrás lo que haces",
+  "en": "it's your call (implies: I disagree, but suit yourself)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "763135ee9e",
+  "es": "de tal palo, tal astilla",
+  "en": "like father, like son (astilla = splinter)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "d73523f21a",
+  "es": "es para mear y no echar gota",
+  "en": "so absurd it's unbelievable (vulgar, colloquial)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "e092201a9e",
+  "es": "éramos pocos y parió la abuela",
+  "en": "just what we needed: a bad situation got worse (parir = to give birth)",
+  "src": "Expressions",
+  "date": "2026-11-30"
+ },
+ {
+  "id": "baca2126af",
+  "es": "de todo hay en la viña del Señor",
+  "en": "it takes all sorts; there are lots of odd people",
+  "src": "Expressions",
+  "date": "2026-11-30"
  }
 ]

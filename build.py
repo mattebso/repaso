@@ -2,6 +2,11 @@
 """Parse `es :: en` lines from the Spanish Obsidian vault into cards.json, then git push."""
 import os,re,json,hashlib,subprocess,sys
 V=os.path.expanduser("~/Library/Mobile Documents/iCloud~md~obsidian/Documents/Spanish"); R=os.path.dirname(os.path.abspath(__file__))
+# iCloud evicts files to 'dataless'; reads then fail with EDEADLK. Download each file first.
+for root,_,fs in os.walk(V):
+    for f in fs:
+        if f.endswith('.md'): subprocess.run(['brctl','download',os.path.join(root,f)])
+import time; time.sleep(5)
 cards={}
 for root,_,fs in os.walk(V):
     if "/_system" in root or "/." in root: continue
