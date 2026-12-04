@@ -5353,5 +5353,180 @@
   "en": "so absurd it's unbelievable (vulgar, colloquial)",
   "src": "Expressions",
   "date": "2026-11-30"
+ },
+ {
+  "id": "62e2a624e3",
+  "es": "la conciliación (laboral/familiar)",
+  "en": "work-life balance (Spain); also reconciliation",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "03ef31f807",
+  "es": "la falsedad",
+  "en": "falseness, fakeness, hypocrisy",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "08bc4707e9",
+  "es": "instagrameable",
+  "en": "instagrammable",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "093c76f266",
+  "es": "el rencor",
+  "en": "resentment, a grudge",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "3c43f2cc88",
+  "es": "la herida",
+  "en": "wound, injury",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "cb6f63c98a",
+  "es": "agobiarse",
+  "en": "to feel overwhelmed",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "024e5b0bc6",
+  "es": "apañarse",
+  "en": "to manage, get by",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "dec0158466",
+  "es": "sobrellevar",
+  "en": "to cope with, to bear",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "0e506703d1",
+  "es": "desahogarse",
+  "en": "to vent, let off steam",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "b4b499308a",
+  "es": "compaginar",
+  "en": "to combine, juggle, balance (two commitments)",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "581e229826",
+  "es": "confiar (en)",
+  "en": "to trust (in)",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "b0afc0d730",
+  "es": "replantearse",
+  "en": "to rethink, reconsider",
+  "src": "Vocab",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "bc9253e68a",
+  "es": "soler: conjugate in present",
+  "en": "suelo, sueles, suele, solemos, soléis, suelen",
+  "src": "Grammar",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "ec585a4b91",
+  "es": "How do you say 'we usually eat late' with soler?",
+  "en": "Solemos cenar tarde",
+  "src": "Grammar",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "1c801f6ea0",
+  "es": "soler + infinitivo (solemos…)",
+  "en": "to usually do (solemos cenar tarde = we usually eat late)",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "d4d5fcd37d",
+  "es": "dar por hecho",
+  "en": "to take for granted, assume",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "2f77559ebf",
+  "es": "dar por sentado",
+  "en": "to take for granted, assume",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "84ef9107e8",
+  "es": "hoy en día",
+  "en": "nowadays",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "594a6394f1",
+  "es": "me agota",
+  "en": "it exhausts me, wears me out",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "82e0ca33a9",
+  "es": "de momento",
+  "en": "for now, for the moment",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "a03796fe51",
+  "es": "me vuelve loco",
+  "en": "it drives me crazy",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "e4165a31d3",
+  "es": "tener curro/trabajo que hacer",
+  "en": "to have work to do (curro = work, colloquial)",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "cb6538c8fa",
+  "es": "una pérdida de tiempo",
+  "en": "a waste of time",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "c7f83aea6f",
+  "es": "más a menudo",
+  "en": "more often",
+  "src": "Expressions",
+  "date": "2026-12-04"
+ },
+ {
+  "id": "0a7577215f",
+  "es": "la venganza es un plato que se sirve frío",
+  "en": "revenge is a dish best served cold",
+  "src": "Expressions",
+  "date": "2026-12-04"
  }
 ]
