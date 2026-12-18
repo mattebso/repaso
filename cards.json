@@ -1379,13 +1379,6 @@
   "date": "2026-07-16"
  },
  {
-  "id": "99165f5540",
-  "es": "el villancico",
-  "en": "Christmas carol",
-  "src": "Vocab",
-  "date": "2026-07-16"
- },
- {
   "id": "4d553d8636",
   "es": "fingir",
   "en": "to pretend, to fake",
@@ -5850,5 +5843,208 @@
   "en": "against the current, against the flow",
   "src": "Expressions",
   "date": "2026-12-14"
+ },
+ {
+  "id": "99165f5540",
+  "es": "el villancico",
+  "en": "Christmas carol",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "91b2bf995c",
+  "es": "el dueño / la dueña",
+  "en": "owner",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "6fae3c0777",
+  "es": "los gemelos / las gemelas",
+  "en": "twins",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "7db55f384e",
+  "es": "los adornos",
+  "en": "ornaments, decorations",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "b15b56f2bd",
+  "es": "el belén",
+  "en": "nativity scene",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "907cb0409c",
+  "es": "el espumillón",
+  "en": "tinsel",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "fd6a3fe248",
+  "es": "el elfo",
+  "en": "elf",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "165bfee50b",
+  "es": "los Reyes Magos",
+  "en": "the Three Kings / Three Wise Men",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "59351d1d14",
+  "es": "la corona navideña",
+  "en": "Christmas wreath",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "94201143a9",
+  "es": "el anfitrión / la anfitriona",
+  "en": "host / hostess",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "6721a5cbb1",
+  "es": "el calcetín navideño",
+  "en": "Christmas stocking",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "b25bf94bb8",
+  "es": "el turrón",
+  "en": "turrón (almond nougat)",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "1526a004f2",
+  "es": "los polvorones",
+  "en": "polvorones (crumbly almond shortbread sweets)",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "f0fcd316d1",
+  "es": "el mazapán",
+  "en": "marzipan",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "4a82166127",
+  "es": "el caldo",
+  "en": "broth, stock",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "7dbcaa3c0d",
+  "es": "encargar",
+  "en": "to order (in advance), to commission; to put someone in charge",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "0ba5e8ffaa",
+  "es": "el encargado / la encargada",
+  "en": "the person in charge, manager",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "05cf82249b",
+  "es": "el pastor",
+  "en": "shepherd",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "fc5ff01705",
+  "es": "el perro ovejero",
+  "en": "sheepdog",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "4aa0102ae1",
+  "es": "las campanas",
+  "en": "bells",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "05302481f6",
+  "es": "las sobras",
+  "en": "leftovers",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "3fa9e573c2",
+  "es": "chiflado/a",
+  "en": "crazy, nuts (= loco/a)",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "d03481a361",
+  "es": "el sacapuntas",
+  "en": "pencil sharpener",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "3242d2917f",
+  "es": "las teclas",
+  "en": "keys (keyboard, piano)",
+  "src": "Vocab",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "ba6427bb28",
+  "es": "Imperfect of soler: conjugate",
+  "en": "solía, solías, solía, solíamos, solíais, solían",
+  "src": "Grammar",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "5aae966939",
+  "es": "How do you say 'it used to be cheaper' with soler?",
+  "en": "Solía ser más barato",
+  "src": "Grammar",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "102aa1cb2b",
+  "es": "solía ser",
+  "en": "it used to be",
+  "src": "Expressions",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "d15ae1e15d",
+  "es": "me veo en la obligación (de)",
+  "en": "I feel obliged (to)",
+  "src": "Expressions",
+  "date": "2026-12-18"
+ },
+ {
+  "id": "70ee48d257",
+  "es": "me siento obligado/a",
+  "en": "I feel obligated",
+  "src": "Expressions",
+  "date": "2026-12-18"
  }
 ]
